@@ -1,0 +1,264 @@
+﻿<UserControl
+    x:Class="DynamicMaster.Steps.Period.Views.Attribute"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converter="clr-namespace:DynamicMaster.Common.Converter"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    mc:Ignorable="d">
+    <UserControl.Resources>
+        <converter:BoolInversionConverter x:Key="BoolInversionConverter" />
+    </UserControl.Resources>
+    <Grid>
+        <StackPanel>
+            <Grid>
+                <DockPanel>
+                    <Label
+                        Width="30"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="通道" />
+                    <Border
+                        Margin="5,0,0,0"
+                        Padding="4,0"
+                        Background="#FFF"
+                        BorderBrush="#FFA5A5A5"
+                        BorderThickness="1"
+                        CornerRadius="2">
+                        <ComboBox
+                            Padding="5"
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Name"
+                            ItemsSource="{Binding Channels}"
+                            SelectedItem="{Binding SelectedChannel}"
+                            SelectedValuePath="Id" />
+                    </Border>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="30"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="起点" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="kN"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Origin, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="30"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="振幅" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="kN"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Amplitude, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="30"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="频率" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="Hz"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Frequency, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="30"
+                        Padding="0"
+                        HorizontalAlignment="Left"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="周期"
+                        DockPanel.Dock="Top" />
+                    <DockPanel Margin="0,5,0,0" DockPanel.Dock="Top">
+                        <RadioButton
+                            x:Name="RbByTimes"
+                            Width="20"
+                            Margin="10,0,0,0"
+                            GroupName="Cycle"
+                            IsChecked="{Binding IsCycle}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="Checked">
+                                    <i:InvokeCommandAction Command="{Binding RefreshCycleTypeCommand}" PassEventArgsToCommand="True" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </RadioButton>
+                        <TextBox
+                            Margin="5,0,0,0"
+                            Padding="5,5,5,5"
+                            materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                            materialDesign:TextFieldAssist.SuffixText="次"
+                            materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                            Background="White"
+                            BorderBrush="#FFA5A5A5"
+                            IsEnabled="{Binding ElementName=RbByTimes, Path=IsChecked}"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                            Tag="1,3"
+                            Text="{Binding Step.StepDetail.CirculateValue, UpdateSourceTrigger=PropertyChanged}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="TextChanged">
+                                    <i:InvokeCommandAction Command="{Binding RefreshCycleCommand}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </TextBox>
+                    </DockPanel>
+                    <DockPanel Margin="0,5,0,0">
+                        <RadioButton
+                            x:Name="RbByTime"
+                            Width="20"
+                            Margin="10,5,0,0"
+                            VerticalAlignment="Top"
+                            GroupName="Cycle"
+                            IsChecked="{Binding IsTime}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="Checked">
+                                    <i:InvokeCommandAction Command="{Binding RefreshCycleTypeCommand}" PassEventArgsToCommand="True" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </RadioButton>
+                        <StackPanel>
+                            <TextBox
+                                Margin="5,0,0,0"
+                                Padding="5,5,5,5"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.SuffixText="天"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="White"
+                                BorderBrush="#FFA5A5A5"
+                                IsEnabled="{Binding ElementName=RbByTime, Path=IsChecked}"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Tag="1,3"
+                                Text="{Binding TimeToCycle.Day, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshCycleCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                            <TextBox
+                                Margin="5,5,0,0"
+                                Padding="5,5,5,5"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.SuffixText="时"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="White"
+                                BorderBrush="#FFA5A5A5"
+                                IsEnabled="{Binding ElementName=RbByTime, Path=IsChecked}"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Tag="1,3"
+                                Text="{Binding TimeToCycle.Hour, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshCycleCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                            <TextBox
+                                Margin="5,5,0,0"
+                                Padding="5,5,5,5"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.SuffixText="分"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="White"
+                                BorderBrush="#FFA5A5A5"
+                                IsEnabled="{Binding ElementName=RbByTime, Path=IsChecked}"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Tag="1,3"
+                                Text="{Binding TimeToCycle.Minute, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshCycleCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                            <TextBox
+                                Margin="5,5,0,0"
+                                Padding="5,5,5,5"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.SuffixText="秒"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="White"
+                                BorderBrush="#FFA5A5A5"
+                                IsEnabled="{Binding ElementName=RbByTime, Path=IsChecked}"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Tag="1,3"
+                                Text="{Binding TimeToCycle.Second, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshCycleCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                        </StackPanel>
+                    </DockPanel>
+                </DockPanel>
+            </Grid>
+        </StackPanel>
+    </Grid>
+</UserControl>

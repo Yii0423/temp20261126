@@ -1,0 +1,298 @@
+﻿<Page
+    x:Class="DynamicMaster.Views.Dialogs.Plot.EditCurveSetting"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converter="clr-namespace:DynamicMaster.Common.Converter"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:diy="clr-namespace:DynamicMaster.Common.DiyControls"
+    xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    Title="{Binding Title}"
+    Width="360"
+    Height="480"
+    Margin="5"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    FontFamily="Microsoft YaHei"
+    FontSize="14"
+    UseLayoutRounding="True"
+    mc:Ignorable="d">
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="SizeToContent" Value="WidthAndHeight" />
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterOwner" />
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="AllowsTransparency" Value="True" />
+            <Setter Property="ResizeMode" Value="NoResize" />
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+    <Page.Effect>
+        <DropShadowEffect
+            BlurRadius="5"
+            Opacity="0.5"
+            ShadowDepth="0" />
+    </Page.Effect>
+    <Page.Resources>
+        <converter:ChooseOneConverter x:Key="ChooseOneConverter" />
+        <converter:BoolInversionConverter x:Key="BoolInversionConverter" />
+        <converter:IsEnabledToBackgroundConverter x:Key="IsEnabledToBackgroundConverter" />
+    </Page.Resources>
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedCommand}" />
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <Grid>
+        <Border Background="#EEEEEE" CornerRadius="5" />
+        <!--  Title 标题区  -->
+        <Grid Height="40" VerticalAlignment="Top">
+            <i:Interaction.Triggers>
+                <i:EventTrigger EventName="MouseLeftButtonDown">
+                    <diy:InvokeCommandAction Command="{Binding DragMoveCommand}" />
+                </i:EventTrigger>
+            </i:Interaction.Triggers>
+            <Border Background="#DDD" CornerRadius="2,2,0,0" />
+            <DockPanel LastChildFill="False">
+                <Label
+                    Padding="10,0"
+                    VerticalContentAlignment="Center"
+                    DockPanel.Dock="Left">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon
+                            Width="20"
+                            Height="20"
+                            Kind="Add" />
+                        <TextBlock
+                            Margin="5,0,0,0"
+                            VerticalAlignment="Center"
+                            Text="{Binding Title}" />
+                    </StackPanel>
+                </Label>
+                <StackPanel
+                    Margin="0,0,5,0"
+                    DockPanel.Dock="Right"
+                    Orientation="Horizontal">
+                    <Button
+                        Padding="5,0"
+                        materialDesign:RippleAssist.Feedback="Red"
+                        Command="{Binding CloseCommand}"
+                        DockPanel.Dock="Right"
+                        FocusVisualStyle="{x:Null}"
+                        Foreground="Red"
+                        Style="{StaticResource MaterialDesignFlatButton}">
+                        <materialDesign:PackIcon Kind="Close" />
+                    </Button>
+                </StackPanel>
+            </DockPanel>
+        </Grid>
+        <!--  Body  -->
+        <Grid Margin="0,40,0,0">
+            <StackPanel
+                Margin="0,0,0,30"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+                <!--  x轴  -->
+                <StackPanel Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="x轴："
+                        FontWeight="Bold" />
+                    <Border
+                        Width="180"
+                        Height="34"
+                        Padding="5,0"
+                        Background="White"
+                        BorderBrush="#AAA"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                        <ComboBox
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Value"
+                            ItemsSource="{Binding AxisesX}"
+                            SelectedItem="{Binding SelectedAxisX}"
+                            SelectedValuePath="Key" />
+                    </Border>
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="通道：" />
+                    <Border
+                        Width="180"
+                        Height="34"
+                        Padding="5,0"
+                        Background="White"
+                        BorderBrush="#AAA"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                        <ComboBox
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Value"
+                            ItemsSource="{Binding ChannelsX}"
+                            SelectedItem="{Binding SelectedChannelX}"
+                            SelectedValuePath="Key" />
+                    </Border>
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="坐标下限：" />
+                    <TextBox
+                        Width="180"
+                        Height="32"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="3"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                        Text="{Binding CurveSetting.Min1, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="坐标上限：" />
+                    <TextBox
+                        Width="180"
+                        Height="32"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="3"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                        Text="{Binding CurveSetting.Max1, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <!--  y轴  -->
+                <StackPanel Margin="0,30,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="y轴："
+                        FontWeight="Bold" />
+                    <Border
+                        Width="180"
+                        Height="34"
+                        Padding="5,0"
+                        Background="White"
+                        BorderBrush="#AAA"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                        <ComboBox
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Value"
+                            ItemsSource="{Binding AxisesY}"
+                            SelectedItem="{Binding SelectedAxisY}"
+                            SelectedValuePath="Key" />
+                    </Border>
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="通道：" />
+                    <Border
+                        Width="180"
+                        Height="34"
+                        Padding="5,0"
+                        Background="White"
+                        BorderBrush="#AAA"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                        <ComboBox
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Value"
+                            ItemsSource="{Binding ChannelsY}"
+                            SelectedItem="{Binding SelectedChannelY}"
+                            SelectedValuePath="Key" />
+                    </Border>
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="坐标下限：" />
+                    <TextBox
+                        Width="180"
+                        Height="32"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="3"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                        Text="{Binding CurveSetting.Min2, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="坐标上限：" />
+                    <TextBox
+                        Width="180"
+                        Height="32"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="3"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                        Text="{Binding CurveSetting.Max2, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+            </StackPanel>
+            <!--  保存  -->
+            <Button
+                Margin="0,0,10,10"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                materialDesign:ButtonAssist.CornerRadius="3"
+                materialDesign:ShadowAssist.ShadowDepth="Depth0"
+                Background="#FF7169BD"
+                BorderThickness="0"
+                Command="{Binding SaveCommand}"
+                Content="保存"
+                DockPanel.Dock="Right"
+                Foreground="#fff"
+                IsDefault="True"
+                Style="{StaticResource MaterialDesignRaisedLightButton}" />
+        </Grid>
+    </Grid>
+</Page>

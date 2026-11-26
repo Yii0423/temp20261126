@@ -1,0 +1,208 @@
+﻿<UserControl
+    x:Class="DynamicMaster.Steps.Speed.Views.Attribute"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    mc:Ignorable="d">
+    <Grid>
+        <StackPanel>
+            <Grid>
+                <DockPanel>
+                    <Label
+                        Width="40"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="通道" />
+                    <Border
+                        Margin="5,0,0,0"
+                        Padding="4,0"
+                        Background="#FFF"
+                        BorderBrush="#FFA5A5A5"
+                        BorderThickness="1"
+                        CornerRadius="2">
+                        <ComboBox
+                            Padding="5"
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Name"
+                            ItemsSource="{Binding Channels}"
+                            SelectedItem="{Binding SelectedChannel}"
+                            SelectedValuePath="Id" />
+                    </Border>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="40"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="目标" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="kN"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Target, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="40"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="速度" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="kN/s"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Speed, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <DockPanel>
+                    <Label
+                        Width="40"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="加速度" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="kN/s²"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.Acceleration, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding UpdateStepCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </DockPanel>
+            </Grid>
+            <Grid Margin="0,10,0,0">
+                <StackPanel>
+                    <DockPanel>
+                        <Label
+                            Width="40"
+                            Padding="0"
+                            HorizontalAlignment="Left"
+                            HorizontalContentAlignment="Right"
+                            VerticalContentAlignment="Center"
+                            Content="保持" />
+                        <TextBox
+                            Margin="5,0,0,0"
+                            Padding="5,5,5,5"
+                            materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                            materialDesign:TextFieldAssist.SuffixText="天"
+                            materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                            Background="White"
+                            BorderBrush="#FFA5A5A5"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                            Tag="1,3"
+                            Text="{Binding TimeToCycle.Day, UpdateSourceTrigger=PropertyChanged}">
+                            <i:Interaction.Triggers>
+                                <i:EventTrigger EventName="TextChanged">
+                                    <i:InvokeCommandAction Command="{Binding RefreshHoldTimeCommand}" />
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                        </TextBox>
+                    </DockPanel>
+                    <TextBox
+                        Margin="45,5,0,0"
+                        Padding="5,5,5,5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="时"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding TimeToCycle.Hour, UpdateSourceTrigger=PropertyChanged}">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding RefreshHoldTimeCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                    <TextBox
+                        Margin="45,5,0,0"
+                        Padding="5,5,5,5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="分"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding TimeToCycle.Minute, UpdateSourceTrigger=PropertyChanged}">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding RefreshHoldTimeCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                    <TextBox
+                        Margin="45,5,0,0"
+                        Padding="5,5,5,5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.SuffixText="秒"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding TimeToCycle.Second, UpdateSourceTrigger=PropertyChanged}">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="TextChanged">
+                                <i:InvokeCommandAction Command="{Binding RefreshHoldTimeCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </TextBox>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </Grid>
+</UserControl>

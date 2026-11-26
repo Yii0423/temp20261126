@@ -1,0 +1,3161 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        "UTMTopM"
+    </assembly>
+    <members>
+        <member name="P:Singo.ATLP.UTMTop.UTMTop.Ctrlloop">
+            <summary>
+控制回路
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMTop.Samples">
+            <summary>
+实时数据
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMTop.Commands">
+            <summary>
+命令
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMTop.Supports">
+            <summary>
+命令支持情况
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.DoCrypt(System.String)">
+            <summary>
+加密激活
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.CheckForCrypt">
+            <summary>
+仅检查设备加密信息，不获取设备加密信息
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.CheckForCrypt(Singo.ATLP.UTMTop.UTMCryptInfo@)">
+            <summary>
+检查设备加密信息，并获取设备加密信息
+</summary>
+            <param name="info">返回的设备加密信息</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.GetDeviceDetail(Singo.ATLP.UTMTop.UTMDeviceDetail@)">
+            <summary>
+获得设备的一些信息
+</summary>
+            <param name="detail">返回的信息</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.Disconnect">
+            <summary>
+断开控制器连接
+</summary>
+            <returns>理想状态下不会返回失败</returns>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.Connect(System.String,System.Boolean)">
+            <summary>
+连接控制器
+</summary>
+            <param name="settings">连接字符串</param>
+            <param name="isLabview">是否是Labview</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMTop.Connect(System.String)">
+            <summary>
+连接控制器
+</summary>
+            <param name="settings">连接字符串</param>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMTop">
+            <summary>
+轴对象
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.Permanent">
+            <summary>
+是否永久激活
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.Message">
+            <summary>
+附加信息
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.DayLeft">
+            <summary>
+还有多少天，0xFFFF表示永久，此时DateExpired没有意义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.DateExpired">
+            <summary>
+到期日期，永久激活后该值无意义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.DateActived">
+            <summary>
+激活日期
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.SerialNo">
+            <summary>
+产品序列号\产品编号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.DeviceID">
+            <summary>
+设备ID
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCryptInfo.Version">
+            <summary>
+加密信息版本
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCryptInfo">
+            <summary>
+设备加密激活信息
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.Feature">
+            <summary>
+特征字符串
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.Fireware">
+            <summary>
+固件版本号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.ID">
+            <summary>
+控制器ID
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.Description">
+            <summary>
+产品描述，就是参数区PRMC_DESC，就是常说的设备名称
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.SerialNo">
+            <summary>
+产品编号，就是参数区PRMC_SERIAL
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.PCBVersion">
+            <summary>
+PCB型号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMDeviceDetail.DeviceModel">
+            <summary>
+控制器型号
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMDeviceDetail">
+            <summary>
+设备信息(比如型号、固件版本等)
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMTopHelper">
+            <summary>
+内部使用的一个帮助类
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleC.ChnlValue">
+            <summary>
+6路传感器的相对码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleC.ChnlAbsCode">
+            <summary>
+6路传感器的绝对码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleC.ChnlRelCode">
+            <summary>
+6路传感器的相对码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleC.Head">
+            <summary>
+采样头
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleC">
+            <summary>
+码值采样
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.BaseTime">
+            <summary>
+基准时间，单位s
+至于为什么保留原始的ms和us，原因有2点：
+1. 早期的控制器不支持us部分，直接这么处理可能会导致时间错误
+2. 超长时间的测试，ms部分可能会回滚，这个时候时间需要外面自行回滚的问题
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.BaseTime_us">
+            <summary>
+基准时间（us）部分
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.BaseTime_ms">
+            <summary>
+基准时间（ms）部分
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.Control">
+            <summary>
+控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.RWSwitch">
+            <summary>
+可读写开关
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.RSwitchOut">
+            <summary>
+只读输出开关
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.RSwitchIn">
+            <summary>
+只读输入开关
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleHead.Stauts">
+            <summary>
+轴的各种状态
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleHead">
+            <summary>
+采样的头
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.PUMP1">
+            <summary>
+主油泵：0关闭，1开启
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.PUMP2">
+            <summary>
+副油泵：0关闭，1开启
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.GRIP1">
+            <summary>
+上钳口：0卸压/异常，1夹紧，2松开
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.GRIP2">
+            <summary>
+下钳口：0卸压/异常，1夹紧，2松开
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.SCREW">
+            <summary>
+丝杆：0停止，1升，2降
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.COLD">
+            <summary>
+冷却系统，1开启，0关闭
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleRWSwitch.OVERLOAD">
+            <summary>
+过载，OUT：0禁止，1使能；IN：0未过载，1过载
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleRWSwitch">
+            <summary>
+可读写开关采样
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleRSwitchOut">
+            <summary>
+只读输出开关采样
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleRSwitchIn">
+            <summary>
+只读输入开关采样
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleSwitch.Value">
+            <summary>
+16无符号整数值
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleSwitch">
+            <summary>
+开关采样
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.SYNC">
+            <summary>
+表示是否正在等待同步信号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.PSZ">
+            <summary>
+表示位置零点是否已经采集
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.ORG">
+            <summary>
+表示原点是否已经采集
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.WAV">
+            <summary>
+表示是否正在执行随机波的后半段
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.ADJ">
+            <summary>
+是否临时采用CMD_STEP_ADJUST的参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.CTRL">
+            <summary>
+当前正在控制的通道， 0xFF表示开度，其它值表示具体控制的通道号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.PNP">
+            <summary>
+是否发生传感器插拔
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.BUFF">
+            <summary>
+命令缓存是否满
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.DIR">
+            <summary>
+当前步骤运行状态 0：保持 1：进程 2：回程 其它值：非常规控制
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.RUN">
+            <summary>
+运行状态 0：停止 1：闭环 2：开环 其它值：未定义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.AUTO">
+            <summary>
+手自动模式
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.ERR">
+            <summary>
+控制器是否报警
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSampleCtrlStatus.Value">
+            <summary>
+状态原始的32无符号整数值
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleCtrlStatus">
+            <summary>
+控制器的各种状态
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSamples.Top">
+            <summary>
+所在的轴
+</summary>
+        </member>
+        <member name="E:Singo.ATLP.UTMTop.UTMSamples.OnSampleEvent">
+            <summary>
+通知调用者一个新的采样到了
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSamples.NtfSampleEvent">
+            <summary>
+通知调用者一个新的采样到了
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetSendFreq(System.UInt16,System.UInt16)">
+            <summary>
+设置采样上送频率(XMC动态控制器)，静态和动态的采样频率可以设置不同的频率
+</summary>
+            <param name="freqStatic">静态采样频率</param>
+            <param name="freqDynamic">动态采样频率</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetSendFreq(System.UInt16)">
+            <summary>
+设置采样上送频率
+</summary>
+            <param name="freq">采样频率</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.FindPosiZero(System.UInt32,System.Int32,System.Int32)">
+            <summary>
+查找位置零点（有些机器可做为复位用）<para />
+沿一个方向查找，直到遇到“零点”开关，设备自动停止运行，并自动记录零点值<para />
+若找到零点，控制器会发送一个位置零点已记录的通知
+</summary>
+            <param name="dir">查找方向 0：向上查找 1：向下查找</param>
+            <param name="fastSpeed">查找时的快速开度值</param>
+            <param name="slowSpeed">查找时的慢速开度值</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.GetPosiZeroCode(System.Int32@)">
+            <summary>
+获取位置的零点码
+</summary>
+            <param name="tareCode">返回的位置零点码</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetPosiValue(System.Single)">
+            <summary>
+特指设置位置值
+</summary>
+            <param name="value">设置的位置值</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetPosiValue(System.Single,System.Int32@)">
+            <summary>
+特指设置位置值
+</summary>
+            <param name="value">设置的位置值</param>
+            <param name="tareCode">返回的位置零点码</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetValue(System.Byte,System.Single)">
+            <summary>
+设置指定通道当前位置为指定值
+</summary>
+            <param name="chnl">通道号 0~5</param>
+            <param name="value">设置的示值</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetValue(System.Byte,System.Single,System.Int32@)">
+            <summary>
+设置指定通道当前位置为指定值
+</summary>
+            <param name="chnl">通道号 0~5</param>
+            <param name="value">设置的示值</param>
+            <param name="tareCode">返回的零点码</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetTare(System.Byte,System.Int32@)">
+            <summary>
+清零指定通道
+</summary>
+            <param name="chnl">通道号 0~5</param>
+            <param name="tareCode">零点码</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.SetTare(System.Byte,System.Int32@,System.Boolean)">
+            <summary>
+清零指定通道
+</summary>
+            <param name="chnl">通道号 0~5</param>
+            <param name="tareCode">零点码</param>
+            <param name="byPC">是否使用上位机零点</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.StopSample">
+            <summary>
+停止采样上送
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.StartSample(Singo.ATLP.UTMTop.UTMSampleID[])">
+            <summary>
+开始采样上送
+</summary>
+            <param name="fields">要上送的采样内容列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSamples.StartSample">
+            <summary>
+开始采样上送
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSamples">
+            <summary>
+轴采样数据
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleCustomFieldTag">
+            <summary>
+内部使用，一个自定义采样的内容描述
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSample.BaseTime">
+            <summary>
+控制器时间
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSample.Version">
+            <summary>
+采样结构的版本，0：旧版固定大小的采样结构 1：自定义上送的采样结构
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSample.default(Singo.ATLP.UTMTop.UTMSampleID)">
+            <summary>
+返回指定采样ID对应的值
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSample">
+            <summary>
+代表一个采样
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.IntfAbsCode(System.UInt16)">
+            <summary>
+某个接口的绝对码
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.IntfRelCode(System.UInt16)">
+            <summary>
+某个接口的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed5">
+            <summary>
+通道5的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed4">
+            <summary>
+通道4的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed3">
+            <summary>
+通道3的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed2">
+            <summary>
+通道2的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed1">
+            <summary>
+通道1的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed0">
+            <summary>
+通道0的速度
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.ChnlSpeed(System.UInt16)">
+            <summary>
+某个通道的速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue5">
+            <summary>
+通道5的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue4">
+            <summary>
+通道4的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue3">
+            <summary>
+通道3的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue2">
+            <summary>
+通道2的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue1">
+            <summary>
+通道1的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue0">
+            <summary>
+通道0的示值
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.ChnlValue(System.UInt16)">
+            <summary>
+某个通道的示值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode5">
+            <summary>
+通道5的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode4">
+            <summary>
+通道4的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode3">
+            <summary>
+通道3的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode2">
+            <summary>
+通道2的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode1">
+            <summary>
+通道1的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode0">
+            <summary>
+通道0的绝对码
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.ChnlAbsCode(System.UInt16)">
+            <summary>
+某个通道的绝对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode5">
+            <summary>
+通道5的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode4">
+            <summary>
+通道4的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode3">
+            <summary>
+通道3的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode2">
+            <summary>
+通道2的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode1">
+            <summary>
+通道1的相对码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode0">
+            <summary>
+通道0的相对码
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMSampleID.ChnlRelCode(System.UInt16)">
+            <summary>
+通道的相对码
+</summary>
+            <param name="chnlIndex">通道号</param>
+            <returns />
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisOriginValue">
+            <summary>
+轴原点值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisOriginCode">
+            <summary>
+轴原点码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisPosiValue">
+            <summary>
+轴位置值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisPosiCode">
+            <summary>
+轴位置码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisValleyValue">
+            <summary>
+轴控制对象谷值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisPeakValue">
+            <summary>
+轴控制对象峰值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisStepRemainTime">
+            <summary>
+轴控制对象当前步骤剩余时间
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisPeriod">
+            <summary>
+轴控制对象周期命令计数
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisAccSpeed">
+            <summary>
+轴控制对象加速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisSpeed">
+            <summary>
+轴控制对象速度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisTargetValue">
+            <summary>
+轴控制对象目标值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisStandardValue">
+            <summary>
+轴控制对象标准值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisCurrValue">
+            <summary>
+轴控制对象当前值
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisStepID">
+            <summary>
+轴控制对象步骤ID
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisControlObj">
+            <summary>
+轴控制对象
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisControl">
+            <summary>
+轴控制量
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisErrorCode">
+            <summary>
+轴错误码
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.AxisStatus">
+            <summary>
+轴状态
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.DevRWSwitch">
+            <summary>
+可读写开关
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.DevRSwitchOut">
+            <summary>
+只读开关,输出
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.DevRSwitchIn">
+            <summary>
+只读开关,输入
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.DevTime">
+            <summary>
+设备时钟(s)
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.DevStatus">
+            <summary>
+设备状态
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSampleID.Version">
+            <summary>
+采样的结构版本
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSampleID">
+            <summary>
+采样的ID，可以使用此ID获得对应采样的值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.SupportList">
+            <summary>
+所有通道的步骤支持情况
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportFix">
+            <summary>
+是否支持固定值控制
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPoints">
+            <summary>
+是否支持定点控制
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPointJump">
+            <summary>
+是否支持阶跃步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportDstGear">
+            <summary>
+是否支持目标跟随命令
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportChlGear">
+            <summary>
+是否支持通道跟随命令
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodDZ">
+            <summary>
+是否支持周期定制波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodCustom">
+            <summary>
+是否支持周期定制波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodSawtooth">
+            <summary>
+是否支持周期锯齿波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodSquare">
+            <summary>
+是否支持周期方波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodTrapezoid">
+            <summary>
+是否支持周期梯形波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodTriangle">
+            <summary>
+是否支持周期三角波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportPeriodSine">
+            <summary>
+是否支持周期正弦波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.SupportSpeed">
+            <summary>
+是否支持速度控制
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.HasSupport">
+            <summary>
+本身是否具有支持的步骤类型
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand_SendStep.StepSupport.ChannelIndex">
+            <summary>
+对应的通道号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommandSupportList.StopEx">
+            <summary>
+下发一个试验步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommandSupportList.SendStep">
+            <summary>
+下发一个试验步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommandSupportList.default(System.UInt32)">
+            <summary>
+根据命令ID获取命令
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCommandSupportList">
+            <summary>
+命令集合, 管理所有命令
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Support">
+            <summary>
+命令是否支持，已经处理过默认支持状态
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.SupportState">
+            <summary>
+原始的支持状态，如果值为 null，则表示不确定
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Description">
+            <summary>
+命令描述，协议中的功能描述，比如 握手
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Caption">
+            <summary>
+命令名称，协议中的功能名称，比如 CMD_SIGN_ON
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Version">
+            <summary>
+命令版本分支，相同功能码，但是不同分支功能
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Code">
+            <summary>
+命令功能码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommand.Id">
+            <summary>
+命令ID
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCommand">
+            <summary>
+命令类
+</summary>
+        </member>
+        <member name="E:Singo.ATLP.UTMTop.UTMCommands.OnFunKeyEvent">
+            <summary>
+通知调用者手控盒按了一个按键
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCommands.NtfFunKeyEvent">
+            <summary>
+通知调用者手控盒按了一个按键
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCommands.Top">
+            <summary>
+所在的轴
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetDest(Singo.ATLP.UTMTop.UTMSetDest)">
+            <summary>
+设置目标跟随步骤的目标值
+</summary>
+            <param name="dest">跟随目标值</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetDest(Singo.ATLP.UTMTop.UTMSetDest[])">
+            <summary>
+设置目标跟随步骤的目标值
+</summary>
+            <param name="dests">跟随目标值</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetWaveDatas(System.Single[])">
+            <summary>
+下发随机波波形
+</summary>
+            <param name="waveData">波形内容</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.StartSync(System.UInt32)">
+            <summary>
+开始同步
+</summary>
+            <param name="syncValue">同步值（预留，暂时填0）</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.DyncMode(System.Boolean)">
+            <summary>
+进入和退出动态模式
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.FunKey(Singo.ATLP.UTMTop.UTMFunKey,Singo.ATLP.UTMTop.UTMFunKeyState)">
+            <summary>
+上位机模拟手控盒按键，相当于上位机做了个手控盒面版，键值直接发给下位机，由下位机执行
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetPIDCorr(System.Byte,System.Single)">
+            <summary>
+设置PID系数
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ChannelMap(System.Byte,System.Byte)">
+            <summary>
+通道映射
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.Calibrate(System.Byte)">
+            <summary>
+进入和退出校准模式
+</summary>
+            <param name="byFlags">0：退出  1：进入</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.GetSwitchEx(Singo.ATLP.UTMTop.UTMSwitchID,System.Byte@)">
+            <summary>
+读取可读写开关(扩展)，单个读取，使用UTMSwitchID模式
+</summary>
+            <param name="wRead">要读取的开关号</param>
+            <param name="wValue">返回的开关状态</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.GetSwitchEx(System.UInt16,System.Byte@)">
+            <summary>
+读取可读写开关(扩展)，单个读取，使用原始的UInt16数字ID模式
+</summary>
+            <param name="wRead">要读取的开关号</param>
+            <param name="wValue">返回的开关状态</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.GetSwitchEx(Singo.ATLP.UTMTop.UTMSwitchID[],System.Byte[])">
+            <summary>
+读取可读写开关(扩展)，使用UTMSwitchID模式
+</summary>
+            <param name="wRead">要读取的开关号列表</param>
+            <param name="wValue">返回的开关状态列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.GetSwitchEx(System.UInt16[],System.Byte[])">
+            <summary>
+读取可读写开关(扩展)，使用原始的UInt16数字ID模式
+</summary>
+            <param name="wRead">要读取的开关号列表</param>
+            <param name="wValue">返回的开关状态列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetSwitchEx(Singo.ATLP.UTMTop.UTMSwitchID[],Singo.ATLP.UTMTop.UTMSwitchID[],Singo.ATLP.UTMTop.UTMSwitchID[])">
+            <summary>
+设置可读写开关(扩展)，使用UTMSwitchID模式
+</summary>
+            <param name="wClear">要清除的开关号列表</param>
+            <param name="wSet">要设置的开关号列表</param>
+            <param name="wNot">要取反的开关号列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetSwitchEx(System.UInt16[],System.UInt16[],System.UInt16[])">
+            <summary>
+设置可读写开关(扩展)，使用原始的UInt16数字ID模式
+</summary>
+            <param name="wClear">要清除的开关号列表</param>
+            <param name="wSet">要设置的开关号列表</param>
+            <param name="wNot">要取反的开关号列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetSwitch(System.UInt16,System.UInt16,System.UInt16)">
+            <summary>
+设置可读写开关
+</summary>
+            <param name="wClear">要清除的开关号列表</param>
+            <param name="wSet">要设置的开关号列表</param>
+            <param name="wNot">要取反的开关号列表</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.OpenReset">
+            <summary>
+控制量复位，液压机，反正我是从来没用过
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SendOpenEx(System.Int32,System.Int32)">
+            <summary>
+开环移动命令
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SendOpen(System.Int32)">
+            <summary>
+开环移动命令，后面已弃用，建议采样SendOpenEx，但是为了兼容部分旧控制器仍然保留
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SendStep(Singo.ATLP.UTMTop.UTMStep)">
+            <summary>
+发送步骤
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.Stop(Singo.ATLP.UTMTop.UTMStopMode,System.Int32,System.Single)">
+            <summary>
+运行停止，可指定停机模式和参数<para />
+此命令在早期的控制系统中不支持，调用此命令会执行强制停机
+</summary>
+            <param name="mode">停机模式</param>
+            <param name="prm1">参数1，由具体的停机模式决定</param>
+            <param name="prm2">参数2，由具体的停机模式决定</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.Stop">
+            <summary>
+运行停止，默认强制停机
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetStopMode(Singo.ATLP.UTMTop.UTMStopScene,Singo.ATLP.UTMTop.UTMStopMode,System.Int32,System.Single)">
+            <summary>
+设置停机模式
+</summary>
+            <param name="scene">停机场景</param>
+            <param name="mode">停机模式</param>
+            <param name="prm1">参数1，由具体的停机模式决定</param>
+            <param name="prm2">参数2，由具体的停机模式决定</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ForwardDir(System.Byte)">
+            <summary>
+设置机构运行方向
+</summary>
+            <param name="dir">目前只有0和1</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetProtect(System.UInt16,System.UInt16,System.UInt16)">
+            <summary>
+设置保护使能
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.SetCtrlMode(System.UInt32)">
+            <summary>
+切换手自动模式
+</summary>
+            <param name="mode">控制模式 0：手动/机械手动  1：自动  2：电子手动</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ClearError">
+            <summary>
+清除报警
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.GetError(System.UInt32@)">
+            <summary>
+获得控制器中的报警代码
+</summary>
+            <param name="code">返回的报警代码</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.PCWrite(Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+写入PC管理区域参数，采样结构参数
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.PCWrite(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+写入PC管理区域参数，直接用字节数组的方式
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.PCRead(Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+读取PC管理区域参数，采样结构参数
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.PCRead(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+读取PC管理区域参数，直接用字节数组的方式
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.WritePrivates(System.UInt32,Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+读取特权参数，采样结构参数
+</summary>
+            <param name="XPrivateAccess">特权参数密码</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.WritePrivates(System.UInt32,System.Byte[],System.Int32,System.Int32)">
+            <summary>
+写入特权参数，直接用字节数组的方式
+</summary>
+            <param name="XPrivateAccess">特权参数密码</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ReadPrivates(Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+读取特权参数，采样结构参数
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ReadPrivates(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+读取特权参数，直接用字节数组的方式
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.BackupParams">
+            <summary>
+备份参数，这是不是需要一个重载函数，可以传递备份进度，有需要再搞
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.WriteParams(Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+写入参数，采样结构参数
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.WriteParams(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+写入参数，直接用字节数组的方式
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ReadParams(Singo.ATLP.UTMTop.UTMPRM,System.Int32,System.Int32)">
+            <summary>
+读取参数，采样结构参数
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ReadParams(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+读取参数，直接用字节数组的方式
+</summary>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.KeepAlive(System.UInt32)">
+            <summary>
+保活命令
+</summary>
+            <param name="aliveTime">保活检查时长 ms</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCommands.ResetDevice">
+            <summary>
+复位设备
+</summary>
+            <returns />
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCommands">
+            <summary>
+命令
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.WarningIndicator">
+            <summary>
+警告灯
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.PowerIndicator">
+            <summary>
+电源灯
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LowerClampRelease">
+            <summary>
+下钳口松开
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LowerClampTighten">
+            <summary>
+下钳口夹紧
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.UpperClampRelease">
+            <summary>
+上钳口松开
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.UpperClampTighten">
+            <summary>
+上钳口夹紧
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LeadScrewDown">
+            <summary>
+丝杆降
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LeadScrewUp">
+            <summary>
+丝杆升
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.AuxiliaryOilPump">
+            <summary>
+副油泵
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.MainOilPump">
+            <summary>
+主油泵
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.ServoEnable">
+            <summary>
+伺服使能
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.Buzzer">
+            <summary>
+蜂鸣器
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.HeatDissipationFan">
+            <summary>
+散热风扇
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.ChargerUnloadValve">
+            <summary>
+蓄能器卸荷阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.QuickRiseDropSolenoidValve">
+            <summary>
+快速升降电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.ClampActionSolenoidValve">
+            <summary>
+钳口动作电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.QuickDropSolenoidValve">
+            <summary>
+快降电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.QuickRiseSolenoidValve">
+            <summary>
+快升电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.UnloadSolenoidValve">
+            <summary>
+卸载电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LoadSolenoidValve">
+            <summary>
+加载电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LowPressureOverflowValve">
+            <summary>
+低压溢流阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.HighPressureOverflowValve">
+            <summary>
+高压溢流阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.LowPressureSolenoidValve">
+            <summary>
+低压电磁阀
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMSwitchID.HighPressureSolenoidValve">
+            <summary>
+高压电磁阀
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMSwitchID.ID">
+            <summary>
+对应的UInt16数字ID
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMSwitchID">
+            <summary>
+开关的ID
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMFunKeyState">
+            <summary>
+手控盒按键状态
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKeyState.Up">
+            <summary>
+表示被松开
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKeyState.Hot">
+            <summary>
+表示持续按住
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKeyState.Down">
+            <summary>
+表示被按下
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKeyState.Press">
+            <summary>
+表示被按了一下 就是单击
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Al0">
+            <summary>
+全部清零
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.At0">
+            <summary>
+自动清零
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.POS">
+            <summary>
+记录位置零位
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.ORG">
+            <summary>
+记录原点
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Ex0">
+            <summary>
+变形清零
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Ps0">
+            <summary>
+位移清零
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Ld0">
+            <summary>
+力值清零
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Ysj">
+            <summary>
+取引伸计
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Ret">
+            <summary>
+返车
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Dn2">
+            <summary>
+慢速下降
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Up2">
+            <summary>
+慢速上升
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Dn1">
+            <summary>
+普通下降或者快速下降
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Up1">
+            <summary>
+普通上升或者快速上升
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Prot">
+            <summary>
+试样保护
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Run">
+            <summary>
+运行
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMFunKey.Stop">
+            <summary>
+停止
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMFunKey.ID">
+            <summary>
+对应的UInt8数字ID
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMFunKey">
+            <summary>
+代表一个手控盒按键
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.WYCOR">
+            <summary>
+位移速度系数 电子式机型
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_HI_LIMIT">
+            <summary>
+位置限位上限
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_LO_LIMIT">
+            <summary>
+位置限位下限
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_POSIZ">
+            <summary>
+位置零点（仅针对绝对式位移传感器）
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_FLAG_POSIZ">
+            <summary>
+标记位置是否已经记录（仅针对绝对式位移传感器）
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_FLAG_RSV">
+            <summary>
+为位置预留
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_FLAG_DIR">
+            <summary>
+位置方向
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_FLAG_TYPE">
+            <summary>
+位移传感器类型
+0xC5：正向
+0x5C：负向
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.HIGH_ROTATE">
+            <summary>
+伺服电机转速下限
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.LOW_ROTATE">
+            <summary>
+伺服电机转速下限
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.CLOSE_ROTATE">
+            <summary>
+闭环伺服电机转速
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.OPEN_ROTATE">
+            <summary>
+开环伺服电机转速
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.CLAMP_DELAY">
+            <summary>
+夹具延时(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.THRESHOLD_DELAY">
+            <summary>
+开关量延时(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.THRESHOLD_ON">
+            <summary>
+开关量阈值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.RETURN_DEG">
+            <summary>
+返车过程电机转速
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.JAW_DEG">
+            <summary>
+钳口动作电机转速
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.UPDN_DEG">
+            <summary>
+油缸升降电机转速
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MAP45_AS">
+            <summary>
+第 4、5 通道映射为
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MAP45_TO">
+            <summary>
+第 4、5 通道映射到
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_K4">
+            <summary>
+模拟通道4灵敏度系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_Z4">
+            <summary>
+模拟通道4硬件零点
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_K3">
+            <summary>
+模拟通道3灵敏度系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_Z3">
+            <summary>
+模拟通道3硬件零点
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_K2">
+            <summary>
+模拟通道2灵敏度系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_Z2">
+            <summary>
+模拟通道2硬件零点
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_K1">
+            <summary>
+模拟通道1灵敏度系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MVV_Z1">
+            <summary>
+模拟通道1硬件零点
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.MACHINE_TYPE">
+            <summary>
+机型信息 值设置为0x4250表示变频，其它值表示伺服
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.HANDSET">
+            <summary>
+手控盒选项
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.POSI_SOURCE">
+            <summary>
+位移来源
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.KEY">
+            <summary>
+控制器密码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.PLUS">
+            <summary>
+电机转一圈所需的脉冲数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain6">
+            <summary>
+第6路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain5">
+            <summary>
+第5路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain4">
+            <summary>
+第4路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain3">
+            <summary>
+第3路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain2">
+            <summary>
+第2路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.Gain1">
+            <summary>
+第1路增益标志
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.SENSOR_USED">
+            <summary>
+使用传感器
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.SENSOR_VALID">
+            <summary>
+有效传感器
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPrivates.InstructionDir">
+            <summary>
+指令方向标志
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPrivates">
+            <summary>
+特权参数结构定义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMWNJ.PRMS">
+            <summary>
+6路传感器参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMWNJ.PRMC">
+            <summary>
+主控制器控制参数
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMWNJ">
+            <summary>
+万能机参数结构定义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS.PRMSCali">
+            <summary>
+传感器校准表参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS.PRMSPID">
+            <summary>
+传感器PID参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS.PRMSMisc">
+            <summary>
+传感器杂项参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS">
+            <summary>
+传感器参数
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMPRMS_CALI.CalcValueByteCode(System.Int32)">
+            <summary>
+根据码值计算示值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.Items">
+            <summary>
+校准分段列表
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.SEGS">
+            <summary>
+分段数目 0~16
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.TARE">
+            <summary>
+零点
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.ITEM.CODE">
+            <summary>
+码值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.ITEM.VALUE">
+            <summary>
+分段值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.ITEM.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.ITEM.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS_CALI.ITEM">
+            <summary>
+代表校准表的其中一个分段
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_CALI.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS_CALI">
+            <summary>
+传感器校准表参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.CHANNEL">
+            <summary>
+PID表通道 只在扩展PID中生效 指向对应的通道
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.TYPE">
+            <summary>
+PID表类型 只在扩展PID中生效 $00:加载PID $01:卸载PID $02:保持PID $FF:无效的PID
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.Items">
+            <summary>
+PID分段列表
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.SEGS">
+            <summary>
+PID分段数目
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.KD">
+            <summary>
+KD
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.KI">
+            <summary>
+KI
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.KP">
+            <summary>
+KP
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.SEG">
+            <summary>
+PID分段截至值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS_PID.ITEM">
+            <summary>
+代表PID的其中一个分段
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_PID.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS_PID">
+            <summary>
+传感器PID参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.MODULUS">
+            <summary>
+默认的刚度系数，表明试件的抵抗变形的能力，越小表示材料越软。范围是 0~1
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.UNLOADDELAY_CODE">
+            <summary>
+卸载码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.UNLOADDELAY_TIME">
+            <summary>
+卸载延时(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.CHANNEL_MAP">
+            <summary>
+通道映射
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.SPEED_THRESHOLD">
+            <summary>
+加载过程的过速阈值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.IDLE_THRESHOLD">
+            <summary>
+开环安全阈值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.HOLD_BRAKE">
+            <summary>
+保持制动系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.HOLD_SPEED">
+            <summary>
+保持速度系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.HOLD_PRE">
+            <summary>
+保持提前系数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.NEG_FULL">
+            <summary>
+负向满量程
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.POS_FULL">
+            <summary>
+正向满量程
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.CTRL_ENTRY">
+            <summary>
+控制入口
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.TYPE1">
+            <summary>
+类型1
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.TYPE0">
+            <summary>
+类型0
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMS_MISC.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMS_MISC">
+            <summary>
+传感器杂项参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.PRMCInside">
+            <summary>
+内部参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.PRMCSpec">
+            <summary>
+特有参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.PRMCCtrl">
+            <summary>
+控制参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.PRMCPWM">
+            <summary>
+比例阀参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.PRMCDevice">
+            <summary>
+设备参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC">
+            <summary>
+控制器控制参数
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMPRMC_INSIDE.prm">
+            <summary>
+设备加密信息，现在已经没啥用了
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_INSIDE.PRIVATE_PWD">
+            <summary>
+特权访问密码
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_INSIDE.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_INSIDE.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC_INSIDE">
+            <summary>
+内部参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.PROTECT">
+            <summary>
+默认保护使能
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.KB_SSPD1">
+            <summary>
+第1(低速)组手控盒慢速速度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.KB_QSPD1">
+            <summary>
+第1(低速)组手控盒快速速度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.KB_SSPD0">
+            <summary>
+第0(高速)组手控盒慢速速度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.KB_QSPD0">
+            <summary>
+第0(高速)组手控盒快速速度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_SPEC.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC_SPEC">
+            <summary>
+特有参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.MIDDLE2">
+            <summary>
+中位控制量2
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.BACK2">
+            <summary>
+回退控制量2
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.STOPDELAY">
+            <summary>
+停止延时(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.UNLOADDELAY2">
+            <summary>
+丝杆卸载延时(s)，部分厂家比如东仪设备
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.UNLOADDELAY">
+            <summary>
+卸载延时(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.MIDDLE">
+            <summary>
+中位控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.DIR">
+            <summary>
+默认的进程时执行机构运行方向
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.BACK">
+            <summary>
+回退控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.OPEN">
+            <summary>
+开环控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.ONCE_MIN">
+            <summary>
+单次最小控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.ONCE_MAX">
+            <summary>
+单次最大控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.MAX_CNT">
+            <summary>
+最大控制量保护次数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.MAX">
+            <summary>
+最大控制量
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_CTRL.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC_CTRL">
+            <summary>
+控制参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.AMPL">
+            <summary>
+颤振幅度(%)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.FREQ">
+            <summary>
+颤振频率(Hz)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.BASE">
+            <summary>
+基础频率(Hz)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.DN">
+            <summary>
+下降时间(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.UP">
+            <summary>
+上升时间(s)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.B">
+            <summary>
+B相初始开度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.A">
+            <summary>
+A相初始开度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.MAX">
+            <summary>
+最大开度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_PWM.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC_PWM">
+            <summary>
+PWM比例阀参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.DESC">
+            <summary>
+设备名称 方便识别的设备友好描述，用户设置
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.MAC">
+            <summary>
+MAC地址
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.IP">
+            <summary>
+IP地址
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.FLAG">
+            <summary>
+设备标识
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.SERIAL">
+            <summary>
+设备编号 出厂编号，出厂设置
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.SEND_FREQ">
+            <summary>
+数据上送频率
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.BAUD">
+            <summary>
+波特率
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.ADDR">
+            <summary>
+地址
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMPRMC_DEVICE.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRMC_DEVICE">
+            <summary>
+设备参数[50BYTE]
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMPRM">
+            <summary>
+UTM参数的结构基类
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCtrlloop.Status">
+            <summary>
+详细的运行状态
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMCtrlloop.IsStarted">
+            <summary>
+是否已经处于运行状态
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCtrlloop.JumpStep(System.Int32,System.Boolean)">
+            <summary>
+步骤跳转
+</summary>
+            <param name="index">调整的步骤索引</param>
+            <param name="wait">是否等待跳转</param>
+            <returns />
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCtrlloop.Stop(Singo.ATLP.UTMTop.UTMStopMode,System.Int32,System.Single)">
+            <summary>
+停止控制回路，可指定停机模式和参数
+</summary>
+            <param name="mode">停机模式</param>
+            <param name="prm1">参数1，由具体的停机模式决定</param>
+            <param name="prm2">参数2，由具体的停机模式决定</param>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCtrlloop.Stop">
+            <summary>
+停止控制回路，默认强制停机
+</summary>
+        </member>
+        <member name="M:Singo.ATLP.UTMTop.UTMCtrlloop.Start">
+            <summary>
+启动控制回路
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStopMode">
+            <summary>
+停机模式
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopMode.Slow">
+            <summary>
+减速停机
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopMode.Force">
+            <summary>
+强制停机
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopMode.Default">
+            <summary>
+默认停机
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStopScene">
+            <summary>
+停机场景
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopScene.HostError">
+            <summary>
+主机异常，控制器暂不支持
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopScene.KeepAlive">
+            <summary>
+保活失效，控制器暂不支持
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopScene.DeviceError">
+            <summary>
+设备报警
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopScene.StepDone">
+            <summary>
+步骤完成
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStopScene.CmdStop">
+            <summary>
+收到停止命令
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMCtrlLoopStatus">
+            <summary>
+控制回路状态
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Stopped">
+            <summary>
+停止
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Except">
+            <summary>
+产生异常
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Full">
+            <summary>
+缓冲已满
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Empty">
+            <summary>
+缓冲有空
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.WaitW">
+            <summary>
+W等带点(发送等待步骤后)
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.WaitI">
+            <summary>
+I等待点(发送立即步骤后)
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Finished">
+            <summary>
+完成
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Open">
+            <summary>
+开度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Idle">
+            <summary>
+空闲
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMCtrlLoopStatus.Start">
+            <summary>
+开始运行
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.DecelValue">
+            <summary>
+减速参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.DecelType">
+            <summary>
+减速方式<para />
+0:不减速<para />
+1:时间减速<para />
+2:限速减速<para />
+0xFF:控制器自定义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.AccelValue">
+            <summary>
+加速参数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.AccelType">
+            <summary>
+加速方式<para />
+0:不加速<para />
+1:时间加速<para />
+2:限速加速<para />
+0xFF:控制器自定义
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.HoldTime">
+            <summary>
+保持时间(ms)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.TargetValue">
+            <summary>
+目标值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.TargetProp">
+            <summary>
+目标属性 'A':绝对目标 'R':相对目标
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.LoadTime">
+            <summary>
+阶跃时间（s）
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPointJump.LoadType">
+            <summary>
+控制方式<para />
+0x00~0x0F: 以哪一路传感器进行“阶跃加载”
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepPointJump">
+            <summary>
+阶跃步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepDstGear.ClutchValue">
+            <summary>
+离合参数值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepDstGear.ClutchType">
+            <summary>
+离合类型
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepDstGear.Base">
+            <summary>
+跟随基数 跟随变化的基数，跟随值 = 目标通道值 * Ratio + Base
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepDstGear.Ratio">
+            <summary>
+跟随比例 跟随变化的比例，跟随值 = 目标通道值 * Ratio + Base
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepDstGear.LoadType">
+            <summary>
+控制方式<para />
+0x00~0x0F: 以哪一路传感器进行“目标跟随加载”
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepDstGear">
+            <summary>
+目标跟随步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.ClutchValue">
+            <summary>
+离合参数值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.ClutchType">
+            <summary>
+离合类型
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.Base">
+            <summary>
+跟随基数 跟随变化的基数，跟随值 = 目标通道值 * Ratio + Base
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.Ratio">
+            <summary>
+跟随比例 跟随变化的比例，跟随值 = 目标通道值 * Ratio + Base
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.Channel">
+            <summary>
+跟随的通道
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.Axis">
+            <summary>
+跟随的轴
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepChlGear.LoadType">
+            <summary>
+控制方式<para />
+0x00~0x0F: 以哪一路传感器进行“通道跟随加载”
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepChlGear">
+            <summary>
+通道跟随步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPoints.SmoothValue">
+            <summary>
+过渡系数<para />
+0：不启用<para />
+1~255：过渡系数值，由下位机自行解释
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPoints.Count">
+            <summary>
+周期数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPoints.LoadType">
+            <summary>
+控制方式<para />
+0x00-0x0F 以哪一路传感器进行周期“定点”加载。<para />
+定点步骤级由命令 CMD_STEP_POINTS 提前发好。<para />
+定点步骤集可以暂存，一次 CMD_STEP_POINTS 可以对应多少次 CMD_STEP_NORM_V。<para /></summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepPoints">
+            <summary>
+定点加载步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepLine.Frequency">
+            <summary>
+频率 Hz，其倒数就是加载到终点值所需时间
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepLine.EndPoint">
+            <summary>
+终点值 &gt; 0 直线加载的终点值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepLine.BeginPoint">
+            <summary>
+起点值 直线加载的起点值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepLine.LoadDir">
+            <summary>
+控制方向 目前只能时 'O'
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepLine.LoadType">
+            <summary>
+控制方式<para />
+0x0-0x0F 以哪一路传感器进行“直线”加载
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepLine">
+            <summary>
+直线加载步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Zero">
+            <summary>
+零点或速度均值(比如速度正弦波时)
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.SmoothValue2">
+            <summary>
+过渡系数2<para />
+0：不启用<para />
+1~255：过渡系数值，由下位机自行解释
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.SmoothValue1">
+            <summary>
+过渡系数1<para />
+0：不启用<para />
+1~255：过渡系数值，由下位机自行解释
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Count">
+            <summary>
+周期数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Phase">
+            <summary>
+相位角
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Frequency">
+            <summary>
+频率
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Half">
+            <summary>
+半波类型<para />
+0:不启用<para />
+1:启用半波<para />
+2:启用连续半波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Duty">
+            <summary>
+占空比
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Amplitude">
+            <summary>
+振幅
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.LoadDir">
+            <summary>
+加载方向  目前只能是'O'
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.Wave">
+            <summary>
+控制波形
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepPeriod.LoadType">
+            <summary>
+控制方式<para />
+0x00~0x0F: 以哪一路通道进行“周期加载”
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepPeriod">
+            <summary>
+周期加载步骤
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepWave">
+            <summary>
+支持的控制波形
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.DZ">
+            <summary>
+定制波，只在定制单中临时使用，标准程序不支持
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Custom">
+            <summary>
+自定义波。波形需要提前发好
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Sawtooth">
+            <summary>
+锯齿波, 通过占空比实现调整中间直线位置，占空比为50%时效果类似于三角波
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Square">
+            <summary>
+方波, 通过占空比实现调整中间直线位置
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Trapezoid">
+            <summary>
+梯形波, 通过占空比实现调整平台长度
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Triangle">
+            <summary>
+三角波
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMStepWave.Sine">
+            <summary>
+正弦波
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.SmoothValue">
+            <summary>
+平滑过渡值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.HoldTime">
+            <summary>
+保持时间
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.HoldType">
+            <summary>
+保持方式 以哪一路的通道进行保持
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.TargetValue">
+            <summary>
+目标值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.TargetProp">
+            <summary>
+目标属性 'A':绝对目标 'R':相对目标
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.TargetType">
+            <summary>
+目标方式 以哪一路的通道的值做为目标
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.LoadSpeed">
+            <summary>
+控制速度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.LoadDir">
+            <summary>
+控制方向 'O' 'P' 'N'
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStepSpeed.LoadType">
+            <summary>
+控制方式<para />
+0x00~0x0F: 以哪一路通道进行“速度加载”<para />
+0xFF: 特指以某个开度进行“开环加载”
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStepSpeed">
+            <summary>
+速度加载步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsString">
+            <summary>
+字符串
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsDouble">
+            <summary>
+双精度浮点数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsSingle">
+            <summary>
+单精度浮点数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsUInt32">
+            <summary>
+32位无符号整数读写
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsInt32">
+            <summary>
+32位有符号整数读写
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsUInt16">
+            <summary>
+16位无符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsInt16">
+            <summary>
+16位有符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.AsByte">
+            <summary>
+8位无符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.LoadLevel">
+            <summary>
+步骤级别 'W' 'I' 'S'<para />
+'W' 代表等待<para />
+'I' 代表立即<para />
+'S' 代表同步
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.Composite">
+            <summary>
+复合命令索引值
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.ID">
+            <summary>
+步骤ID
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsPointJump">
+            <summary>
+是否是阶跃步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsDstGear">
+            <summary>
+是否是通道跟随步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsChlGear">
+            <summary>
+是否是通道跟随步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsLine">
+            <summary>
+是否是直线加载步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsPoints">
+            <summary>
+是否是定点加载步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsPeriod">
+            <summary>
+是否是周期步骤
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStep.IsSpeed">
+            <summary>
+是否是速度步骤
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStep">
+            <summary>
+表示一个步骤，不能直接使用
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsString">
+            <summary>
+字符串
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsDouble">
+            <summary>
+双精度浮点数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsSingle">
+            <summary>
+单精度浮点数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsUInt32">
+            <summary>
+32位无符号整数读写
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsInt32">
+            <summary>
+32位有符号整数读写
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsUInt16">
+            <summary>
+16位无符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsInt16">
+            <summary>
+16位有符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.AsByte">
+            <summary>
+8位无符号整数
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.Length">
+            <summary>
+参数结构的长度
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMStructVisit.Start">
+            <summary>
+参数结构的开始位置
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMStructVisit">
+            <summary>
+UTM结构数据访问基类，封装了各种数据类型基础的寄存器读写功能
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMException.Result">
+            <summary>
+返回的内容
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMException">
+            <summary>
+UTMController API 异常类，实际就是API的错误号
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMResult.NoError">
+            <summary>
+是否没有错误
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMResult.Succeeded">
+            <summary>
+是否成功
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMResult.Message">
+            <summary>
+具体的错误信息
+</summary>
+        </member>
+        <member name="P:Singo.ATLP.UTMTop.UTMResult.Code">
+            <summary>
+返回的错误码，等于2000时表示无错误
+</summary>
+        </member>
+        <member name="F:Singo.ATLP.UTMTop.UTMResult.IDX_OK">
+            <summary>
+正确执行Code对应的值
+</summary>
+        </member>
+        <member name="T:Singo.ATLP.UTMTop.UTMResult">
+            <summary>
+UTMController API 命令返回值
+</summary>
+        </member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepCanceled">
+@brief 步骤流程回调：步骤流程的一个步骤已经取消
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepWaiting">
+@brief 步骤流程回调：步骤流程的一个步骤正在等待
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepFinished">
+@brief 步骤流程回调：步骤流程的一个步骤已经完成
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepHolded">
+@brief 步骤流程回调：步骤流程的一个步骤已经保持
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepStarted">
+@brief 步骤流程回调：步骤流程的一个步骤已经开始执行
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepSend">
+@brief 步骤流程回调：步骤流程的一个步骤已经下发
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepReplaced">
+@brief 步骤流程回调：步骤流程的一个步骤已经被替换
+@param callback 回调函数，其参数index表明步骤的索引，oldID是原来步骤的ID，newID是新步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepDeleting">
+@brief 步骤流程回调：步骤流程的一个步骤即将删除
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnStepAdded">
+@brief 步骤流程回调：步骤流程的一个步骤已经加入
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnLoopFinished">
+@brief 步骤流程回调：步骤流程正常结束
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnLoopExcepted">
+@brief 步骤流程回调：步骤流程异常了
+@param callback 回调函数，其参数reason表明异常的原因
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnLoopNextWaiting">
+@brief 步骤流程回调：下一个等待的步骤序号 
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnLoopStopped">
+@brief 步骤流程回调：步骤流程被人为中止
+</member>
+        <member name="D:Singo.ATLP.UTM.PSetOnLoopStarted">
+@brief 步骤流程回调：步骤流程开始
+</member>
+        <member name="M:Singo.ATLP.UTM.CheckSum(Singo.ATLP.UTM.XUTMTop*,System.Byte*,System.Byte,System.Byte,System.Byte,System.Byte,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 请求控制器进行校验
+@param checksum 校验结果值，最多32字节，具体用到了多少字节，由校验方式决定，未用到的字节填充0
+@param major 校验主目标, CHECKSUM_MAJOR_XXX
+@param minor 校验次目标（由主目标决定，如果没有次目标，应该为0）
+@param method 校验方法，CHECKSUM_METHOD_XXX
+@param rsv 保留，为0
+@param offset 校验的起始位置
+@param len 校验的长度，为0表示全部
+</member>
+        <member name="M:Singo.ATLP.UTM.GetSwitchEx(Singo.ATLP.UTM.XUTMTop*,System.UInt16,System.UInt16!System.Runtime.CompilerServices.IsConst*,System.Byte*)">
+@brief 获得扩展开关状态
+@param count 待获取的开关数量
+@param IDs 待获取的开关ID集合
+@param Status 获取的开关状态集合
+</member>
+        <member name="M:Singo.ATLP.UTM.SetSwitchEx(Singo.ATLP.UTM.XUTMTop*,System.UInt16,System.UInt16!System.Runtime.CompilerServices.IsConst*,System.UInt16,System.UInt16!System.Runtime.CompilerServices.IsConst*,System.UInt16,System.UInt16!System.Runtime.CompilerServices.IsConst*)">
+@brief 设置扩展开关
+@param clearS 清除的开关数量
+@param clearIDs 清除的开关ID集合
+@param setS 置位的开关数量
+@param setIDs 置位的开关ID集合
+@param notS 取反的开关数量
+@param notIDs 取反的开关ID集合
+</member>
+        <member name="M:Singo.ATLP.UTM.StopMode(Singo.ATLP.UTM.XUTMTop*,System.Byte,System.Byte,System.UInt16,System.UInt32!System.Runtime.CompilerServices.IsLong,System.Single)">
+@brief 停机模式
+@param scene 停机场景, SCENE_XXX
+@param mode 停机方式，MODE_XXX
+@param rsv1 预留 0
+@param rsv2 预留 0
+@param rsv3 预留 0
+</member>
+        <member name="M:Singo.ATLP.UTM.GetStepSupport(Singo.ATLP.UTM.XUTMTop*,System.UInt16(*)[N2])">
+@brief 步骤支持情况
+@param channels 步骤通道的支持情况，每个通道2个WORD, channels[15]表示开度
+</member>
+        <member name="D:Singo.ATLP.UTM.ChannelSupport">
+@brief 通道支持情况，其实是一个两个WORD
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepCanceled(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经取消
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepWaiting(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤正在等待
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepFinished(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经完成
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepHolded(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经保持
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepStarted(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经开始执行
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepSend(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经下发
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepReplaced(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经被替换
+@param callback 回调函数，其参数index表明步骤的索引，oldID是原来步骤的ID，newID是新步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepDeleting(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤即将删除
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnStepAdded(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32,System.Void*),System.Void*)">
+@brief 设置步骤流程回调：步骤流程的一个步骤已经加入
+@param callback 回调函数，其参数index表明步骤的索引，ID是步骤的ID
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnLoopFinished(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64),System.Void*)">
+@brief 设置步骤流程回调：步骤流程正常结束
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnLoopExcepted(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.UInt32!System.Runtime.CompilerServices.IsLong),System.Void*)">
+@brief 设置步骤流程回调：步骤流程异常了
+@param callback 回调函数，其参数reason表明异常的原因
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnLoopNextWaiting(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64,System.Int32*!System.Runtime.CompilerServices.IsImplicitlyDereferenced),System.Void*)">
+@brief 设置步骤流程回调：下一个等待的步骤序号 
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnLoopStopped(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64),System.Void*)">
+@brief 设置步骤流程回调：步骤流程被人为中止
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOnLoopStarted(Singo.ATLP.UTM.XUTMTop*,=FUNC:System.Void(System.Void*,Singo.ATLP.UTM.XUTMTop*,System.Int64),System.Void*)">
+@brief 设置步骤流程回调：步骤流程开始
+</member>
+        <member name="M:Singo.ATLP.UTM.StopEx(Singo.ATLP.UTM.XUTMTop*,System.Byte,System.UInt16,System.Int32!System.Runtime.CompilerServices.IsLong,System.Single)">
+@brief 扩展停机指令
+@param mode 停机模式，0表示默认停机，1表示强制停机，2表示减速停机
+@param res 预留，为0
+@param lParam 停机用到的整形参数，未使用时，预留0
+@param fParam 停机时用到的浮点参数，未使用时，预留0
+@return 
+</member>
+        <member name="M:Singo.ATLP.UTM.GetClock(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced)">
+@brief 获得下位机的时钟
+@param loCor 修正时钟低32位
+@param hiCor 修正时钟高32位
+@param loOrg 原始时钟低32位
+@param hiOrg 原始时钟高32位
+</member>
+        <member name="M:Singo.ATLP.UTM.SetDuration(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 设置时长同步的标准值
+@param lo 同步时长标准值的低32位
+@param hi 同步时长标准值的高32位
+</member>
+        <member name="M:Singo.ATLP.UTM.GetDuration(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced)">
+@brief 获取时长同步结果（相当于示值）
+@param lo 同步时长结果的低32位
+@param hi 同步时长结果的高32位
+</member>
+        <member name="M:Singo.ATLP.UTM.SyncClock(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 同步时钟
+@param type 0：同步时刻，1：同步时长
+@param lo 同步时长时保留为0，同步时刻时是时刻的低32位
+@param hi 同步时长时保留为0，同步时刻时是时刻的高32位
+@param rsv 保留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.SyncSignal(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 让控制器产生一个同步信号 
+@param value 预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.StartSync(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 开始同步
+@param value 预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.SetBlock(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32,System.Byte!System.Runtime.CompilerServices.IsConst*,System.UInt32*)">
+@brief 设置块
+@param index 起始块索引
+@param count 块数量
+@param Block 块数据的数据，应是count * BlockSize，BlockSize=64
+@param countGet 实际设置的块数量，
+@note 
+实际设置块数量小于等于请求的块数量，当遇到一个下位机未定义的块索引时，就会中止设置，只返回前面已经设置的块数据 
+</member>
+        <member name="M:Singo.ATLP.UTM.GetBlock(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong,System.UInt32,System.Byte*,System.UInt32*)">
+@brief 获得块
+@param index 起始块索引
+@param count 块数量
+@param Block 块数据的缓存，应分配count * BlockSize，BlockSize=64
+@param countGet 实际获得的块数量，
+@note 
+实际获得块数量小于等于请求的块数量，当遇到一个下位机未定义的块索引时，就会中止获取，只返回前面已经获取的块数据 
+</member>
+        <member name="M:Singo.ATLP.UTM.GetOrigin(Singo.ATLP.UTM.XUTMTop*,System.Int32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 返回当前的原点码
+@param lOrigin 当前的原点码
+@param Flags 选项，预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.SetOrigin(Singo.ATLP.UTM.XUTMTop*,System.Int32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.Single,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 设置原点值（间接设置原点码）
+@param lOrigin 设置原点值后的原点码（当前原点码)
+@param value 当前位置的原点值
+@param Flags 选项，预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.GetPosiz(Singo.ATLP.UTM.XUTMTop*,System.Int32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 获得零位码
+@param lPosiz 零位码
+@param Flags 选项，预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.SetPosiz(Singo.ATLP.UTM.XUTMTop*,System.Int32!System.Runtime.CompilerServices.IsLong*!System.Runtime.CompilerServices.IsImplicitlyDereferenced,System.Single,System.UInt32!System.Runtime.CompilerServices.IsLong)">
+@brief 设置位置值（间接设置零位码）
+@param lPosiz 设置位置值后的零位码（当前零位码)
+@param value 当前位置的位置值
+@param Flags 选项，预留，为0
+</member>
+        <member name="M:Singo.ATLP.UTM.FindPosiz(Singo.ATLP.UTM.XUTMTop*,System.UInt32!System.Runtime.CompilerServices.IsLong,System.Int32!System.Runtime.CompilerServices.IsLong,System.Int32!System.Runtime.CompilerServices.IsLong,System.Single,System.Single)">
+@brief 查找零位
+@param dwFlags 查找选项，第0位为0表示向上查找，为1表示向下查找
+@param lOpen 查找时的快速开度值
+@param lOpen2 查找时的慢速开度值
+@param v1, v2 预留，为0
+@remark 沿一个方向查找，直到遇到“零位”开关，设备自动停止运行，并自动记录零位值
+</member>
+    </members>
+</doc>

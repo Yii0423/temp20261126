@@ -1,0 +1,218 @@
+﻿<Page
+    x:Class="DynamicMaster.Views.Dialogs.Account.Edit"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:diy="clr-namespace:DynamicMaster.Common.DiyControls"
+    xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    Title="{Binding Title}"
+    Width="320"
+    Height="300"
+    Margin="5"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    FontSize="14"
+    UseLayoutRounding="True"
+    mc:Ignorable="d">
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="Width" Value="330" />
+            <Setter Property="Height" Value="310" />
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterOwner" />
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="AllowsTransparency" Value="True" />
+            <Setter Property="ResizeMode" Value="NoResize" />
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+    <Page.Effect>
+        <DropShadowEffect
+            BlurRadius="5"
+            Opacity="0.5"
+            ShadowDepth="0" />
+    </Page.Effect>
+    <Grid>
+        <Border Background="#EEEEEE" CornerRadius="5" />
+        <!--  Title 标题区  -->
+        <Grid Height="40" VerticalAlignment="Top">
+            <i:Interaction.Triggers>
+                <i:EventTrigger EventName="MouseLeftButtonDown">
+                    <diy:InvokeCommandAction Command="{Binding DragMoveCommand}" />
+                </i:EventTrigger>
+            </i:Interaction.Triggers>
+            <Border Background="#DDD" CornerRadius="2,2,0,0" />
+            <DockPanel LastChildFill="False">
+                <Label
+                    Padding="10,0"
+                    VerticalContentAlignment="Center"
+                    DockPanel.Dock="Left"
+                    IsHitTestVisible="False">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon
+                            Width="20"
+                            Height="20"
+                            Kind="Account" />
+                        <TextBlock
+                            Margin="5,0,0,0"
+                            VerticalAlignment="Center"
+                            Text="{Binding Title}" />
+                    </StackPanel>
+                </Label>
+                <StackPanel
+                    Margin="0,0,5,0"
+                    DockPanel.Dock="Right"
+                    Orientation="Horizontal">
+                    <Button
+                        Padding="5,0"
+                        materialDesign:RippleAssist.Feedback="Red"
+                        Command="{Binding CloseCommand}"
+                        DockPanel.Dock="Right"
+                        FocusVisualStyle="{x:Null}"
+                        Foreground="Red"
+                        Style="{StaticResource MaterialDesignFlatButton}">
+                        <materialDesign:PackIcon Kind="Close" />
+                    </Button>
+                </StackPanel>
+            </DockPanel>
+        </Grid>
+        <!--  Body  -->
+        <Grid Margin="0,40,0,0">
+            <StackPanel
+                Margin="0,-30,0,0"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+                <StackPanel
+                    Margin="10,0"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="名称：" />
+                    <TextBox
+                        Width="130"
+                        Height="32"
+                        Margin="5,0,0,0"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="4"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Foreground="Black"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="0,1"
+                        Text="{Binding Account.Name, UpdateSourceTrigger=PropertyChanged}"
+                        TextWrapping="NoWrap" />
+                </StackPanel>
+                <StackPanel
+                    Margin="0,10,0,0"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal"
+                    Visibility="Collapsed">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="等级：" />
+                    <Border
+                        Width="130"
+                        Height="34"
+                        Margin="5,0,0,0"
+                        Padding="5,0"
+                        Background="#FFF"
+                        BorderBrush="Black"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                        <ComboBox
+                            materialDesign:ComboBoxAssist.ClassicMode="True"
+                            materialDesign:TextFieldAssist.UnderlineBrush="Transparent"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            DisplayMemberPath="Value"
+                            IsEnabled="{Binding CanEditRole}"
+                            ItemsSource="{Binding Roles}"
+                            SelectedItem="{Binding SelectedRole}"
+                            SelectedValuePath="Key" />
+                    </Border>
+                </StackPanel>
+                <StackPanel
+                    Margin="0,10,0,0"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="新密码：" />
+                    <PasswordBox
+                        Width="130"
+                        Height="32"
+                        Margin="5,0,0,0"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedPasswordBox}"
+                        Tag="0,1">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="PasswordChanged">
+                                <diy:InvokeCommandAction Command="{Binding PasswordChangedCommand}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </PasswordBox>
+                </StackPanel>
+                <StackPanel
+                    Margin="0,10,0,0"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal">
+                    <Label
+                        Width="80"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="重复新密码：" />
+                    <PasswordBox
+                        Width="130"
+                        Height="32"
+                        Margin="5,0,0,0"
+                        Padding="-12,-7"
+                        VerticalContentAlignment="Center"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignOutlinedPasswordBox}"
+                        Tag="0,1">
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="PasswordChanged">
+                                <diy:InvokeCommandAction Command="{Binding PasswordChanged2Command}" />
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </PasswordBox>
+                </StackPanel>
+            </StackPanel>
+            <!--  保存  -->
+            <Button
+                Margin="0,0,10,10"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                materialDesign:ShadowAssist.ShadowDepth="Depth0"
+                Background="#FF7169BD"
+                BorderThickness="0"
+                Command="{Binding SaveCommand}"
+                Content="保存"
+                DockPanel.Dock="Right"
+                Foreground="#fff"
+                IsDefault="True" />
+        </Grid>
+    </Grid>
+</Page>

@@ -1,0 +1,16 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="StringSoftType">压装</sys:String>
+    <sys:String x:Key="StringLoad">压力</sys:String>
+    <sys:String x:Key="StringLoadUnit">N</sys:String>
+    <sys:String x:Key="StringLoadSpeed">压力速度</sys:String>
+    <sys:String x:Key="StringLoadSpeedUnit">N/s</sys:String>
+    <sys:String x:Key="StringDisplacement">位移</sys:String>
+    <sys:String x:Key="StringDisplacementUnit">mm</sys:String>
+    <sys:String x:Key="StringDisplacementSpeed">位移速度</sys:String>
+    <sys:String x:Key="StringDisplacementSpeedUnit">mm/s</sys:String>
+    <sys:String x:Key="StringPosition">位置</sys:String>
+    <sys:String x:Key="StringPositionUnit">mm</sys:String>
+</ResourceDictionary>

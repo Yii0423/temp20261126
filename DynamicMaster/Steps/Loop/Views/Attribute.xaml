@@ -1,0 +1,47 @@
+﻿<UserControl
+    x:Class="DynamicMaster.Steps.Loop.Views.Attribute"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    mc:Ignorable="d">
+    <Grid>
+        <StackPanel>
+            <Grid>
+                <DockPanel>
+                    <Label
+                        Width="58"
+                        Padding="0"
+                        HorizontalContentAlignment="Right"
+                        VerticalContentAlignment="Center"
+                        Content="循环次数" />
+                    <TextBox
+                        Margin="5,0,0,0"
+                        Padding="5,5,25,5"
+                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                        Background="White"
+                        BorderBrush="#FFA5A5A5"
+                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                        Tag="1,3"
+                        Text="{Binding Step.StepDetail.CirculateValue, UpdateSourceTrigger=PropertyChanged}" />
+                </DockPanel>
+                <Border
+                    Width="25"
+                    Margin="0,1,1,1"
+                    Padding="3,0"
+                    HorizontalAlignment="Right"
+                    Background="#EEE"
+                    BorderBrush="#FFA5A5A5"
+                    BorderThickness="1,0,0,0"
+                    CornerRadius="0,2,2,0"
+                    IsHitTestVisible="False">
+                    <TextBlock VerticalAlignment="Center" Text="次" />
+                </Border>
+            </Grid>
+        </StackPanel>
+    </Grid>
+</UserControl>

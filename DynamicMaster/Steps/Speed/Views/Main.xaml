@@ -1,0 +1,123 @@
+﻿<UserControl
+    x:Class="DynamicMaster.Steps.Speed.Views.Main"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converter="clr-namespace:DynamicMaster.Common.Converter"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    Uid="{Binding Step.Id}"
+    Height="40"
+    HorizontalAlignment="Center"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    FontSize="14"
+    mc:Ignorable="d">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedCommand}" PassEventArgsToCommand="True" />
+        </i:EventTrigger>
+        <i:EventTrigger EventName="MouseLeftButtonDown">
+            <i:InvokeCommandAction Command="{Binding SelectedCommand}" PassEventArgsToCommand="True" />
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <UserControl.Resources>
+        <converter:StepScheduleToUcWidthConverter x:Key="StepScheduleToUcWidthConverter" />
+        <converter:CirculateValueConverter x:Key="CirculateValueConverter" />
+    </UserControl.Resources>
+    <Grid>
+        <materialDesign:Card materialDesign:ShadowAssist.ShadowDepth="{Binding Elevation}" UniformCornerRadius="2">
+            <Grid>
+                <Border
+                    Padding="10"
+                    Background="#FF74B8F3"
+                    CornerRadius="3">
+                    <StackPanel Margin="0,0,14,0" Orientation="Horizontal">
+                        <materialDesign:PackIcon
+                            Width="24"
+                            Height="24"
+                            VerticalAlignment="Center"
+                            Kind="SlopeUphill" />
+                        <TextBlock
+                            Margin="3,0,0,0"
+                            VerticalAlignment="Center"
+                            Foreground="White"
+                            Text="直线加载" />
+                        <materialDesign:PackIcon
+                            Width="24"
+                            Height="24"
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Kind="Target" />
+                        <StackPanel
+                            Margin="3,0,0,0"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal"
+                            TextBlock.Foreground="White">
+                            <TextBlock Text="{Binding Step.StepDetail.Target}" />
+                            <TextBlock Text="kN" />
+                        </StackPanel>
+                        <materialDesign:PackIcon
+                            Width="24"
+                            Height="24"
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Kind="SpeedometerMedium" />
+                        <StackPanel
+                            Margin="3,0,0,0"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal"
+                            TextBlock.Foreground="White">
+                            <TextBlock Text="{Binding Step.StepDetail.Speed}" />
+                            <TextBlock Text="kN/s" />
+                        </StackPanel>
+                        <materialDesign:PackIcon
+                            Width="24"
+                            Height="24"
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Kind="Speedometer" />
+                        <StackPanel
+                            Margin="3,0,0,0"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal"
+                            TextBlock.Foreground="White">
+                            <TextBlock Text="{Binding Step.StepDetail.Acceleration}" />
+                            <TextBlock Text="kN/s²" />
+                        </StackPanel>
+                        <materialDesign:PackIcon
+                            Width="24"
+                            Height="24"
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Kind="ClockOutline" />
+                        <TextBlock
+                            Margin="3,0,0,0"
+                            VerticalAlignment="Center"
+                            Foreground="White"
+                            Tag="Circulate"
+                            Text="{Binding Step.StepDetail, Converter={StaticResource CirculateValueConverter}}" />
+                    </StackPanel>
+                </Border>
+                <Button
+                    Width="24"
+                    Height="24"
+                    Padding="0"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    materialDesign:RippleAssist.Feedback="Red"
+                    FocusVisualStyle="{x:Null}"
+                    Foreground="Red"
+                    Style="{StaticResource MaterialDesignFlatLightButton}">
+                    <i:Interaction.Triggers>
+                        <i:EventTrigger EventName="Click">
+                            <i:InvokeCommandAction Command="{Binding RemoveCommand}" CommandParameter="{Binding Path=., RelativeSource={RelativeSource Mode=FindAncestor, AncestorType=UserControl}}" />
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <materialDesign:PackIcon Kind="Close" />
+                </Button>
+            </Grid>
+        </materialDesign:Card>
+    </Grid>
+</UserControl>

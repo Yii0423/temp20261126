@@ -1,0 +1,638 @@
+﻿<Page
+    x:Class="DynamicMaster.Views.Dialogs.PlotSetting"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converter="clr-namespace:DynamicMaster.Common.Converter"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:diy="clr-namespace:DynamicMaster.Common.DiyControls"
+    xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:prism="http://prismlibrary.com/"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+    Title="{Binding Title}"
+    Width="1051"
+    Height="700"
+    Margin="5"
+    prism:ViewModelLocator.AutoWireViewModel="True"
+    FontSize="14"
+    UseLayoutRounding="True"
+    mc:Ignorable="d">
+    <prism:Dialog.WindowStyle>
+        <Style TargetType="Window">
+            <Setter Property="SizeToContent" Value="WidthAndHeight" />
+            <Setter Property="prism:Dialog.WindowStartupLocation" Value="CenterOwner" />
+            <Setter Property="WindowStyle" Value="None" />
+            <Setter Property="AllowsTransparency" Value="True" />
+            <Setter Property="ResizeMode" Value="NoResize" />
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+    </prism:Dialog.WindowStyle>
+    <Page.Resources>
+        <sys:Int32 x:Key="I0">0</sys:Int32>
+        <converter:DecimalPrecisionConverter x:Key="DecimalPrecisionConverter" />
+        <converter:ResultToStringConverter x:Key="ResultToStringConverter" />
+        <converter:ResultToBackgroundConverter x:Key="ResultToBackgroundConverter" />
+        <converter:AccountLevelToIsEnabledConverter x:Key="AccountLevelToIsEnabledConverter" />
+        <converter:IsEqualsConverter x:Key="IsEqualsConverter" />
+    </Page.Resources>
+    <Page.Effect>
+        <DropShadowEffect
+            BlurRadius="5"
+            Opacity="0.5"
+            ShadowDepth="0" />
+    </Page.Effect>
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <diy:InvokeCommandAction Command="{Binding LoadedCommand}" />
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <Grid>
+        <Border Background="#EEE" CornerRadius="5" />
+        <!--  Title 标题区  -->
+        <Grid Height="40" VerticalAlignment="Top">
+            <i:Interaction.Triggers>
+                <i:EventTrigger EventName="MouseLeftButtonDown">
+                    <diy:InvokeCommandAction Command="{Binding DragMoveCommand}" />
+                </i:EventTrigger>
+            </i:Interaction.Triggers>
+            <Border Background="#DDD" CornerRadius="2,2,0,0" />
+            <DockPanel LastChildFill="False">
+                <Label
+                    Padding="10,0"
+                    VerticalContentAlignment="Center"
+                    DockPanel.Dock="Left"
+                    IsHitTestVisible="False">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon
+                            Width="20"
+                            Height="20"
+                            Kind="ChartBellCurveCumulative" />
+                        <TextBlock
+                            Margin="5,0,0,0"
+                            VerticalAlignment="Center"
+                            Text="{Binding Title}" />
+                    </StackPanel>
+                </Label>
+                <StackPanel
+                    Margin="0,0,5,0"
+                    DockPanel.Dock="Right"
+                    Orientation="Horizontal">
+                    <Button
+                        Padding="5,0"
+                        materialDesign:RippleAssist.Feedback="Red"
+                        Command="{Binding CloseCommand}"
+                        DockPanel.Dock="Right"
+                        FocusVisualStyle="{x:Null}"
+                        Foreground="Red"
+                        Style="{StaticResource MaterialDesignFlatButton}">
+                        <materialDesign:PackIcon Kind="Close" />
+                    </Button>
+                </StackPanel>
+            </DockPanel>
+        </Grid>
+        <!--  Body  -->
+        <Grid Margin="0,40,0,0" Opacity="1">
+            <!--  操作  -->
+            <Grid Margin="10,0,10,10" VerticalAlignment="Bottom">
+                <!--  新增曲线  -->
+                <Button
+                    HorizontalAlignment="Left"
+                    materialDesign:ButtonAssist.CornerRadius="3"
+                    materialDesign:ShadowAssist.ShadowDepth="Depth0"
+                    Background="#FF0B8EFF"
+                    BorderThickness="0"
+                    Command="{Binding AddCurveCommand}"
+                    DockPanel.Dock="Bottom"
+                    Foreground="#fff"
+                    IsDefault="True"
+                    Style="{StaticResource MaterialDesignRaisedLightButton}"
+                    Visibility="{Binding TabSelectedIndex, Converter={StaticResource IsEqualsConverter}, ConverterParameter=1}">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon VerticalAlignment="Center" Kind="Plus" />
+                        <TextBlock Margin="0,0,0,0" Text="新增曲线" />
+                    </StackPanel>
+                </Button>
+                <!--  保存  -->
+                <Button
+                    HorizontalAlignment="Right"
+                    materialDesign:ButtonAssist.CornerRadius="3"
+                    materialDesign:ShadowAssist.ShadowDepth="Depth0"
+                    Background="#FF7169BD"
+                    BorderThickness="0"
+                    Command="{Binding SaveCommand}"
+                    DockPanel.Dock="Bottom"
+                    Foreground="#fff"
+                    IsDefault="True"
+                    Style="{StaticResource MaterialDesignRaisedLightButton}"
+                    Visibility="{Binding TabSelectedIndex, Converter={StaticResource IsEqualsConverter}, ConverterParameter=0}">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon VerticalAlignment="Center" Kind="ContentSave" />
+                        <TextBlock Margin="3,0,0,0" Text="保存" />
+                    </StackPanel>
+                </Button>
+            </Grid>
+            <TabControl
+                Margin="10,10,10,42"
+                HorizontalContentAlignment="Left"
+                materialDesign:ColorZoneAssist.Mode="Standard"
+                materialDesign:ShadowAssist.ShadowEdges="None"
+                SelectedIndex="{Binding TabSelectedIndex}">
+                <TabItem Header="曲线管理">
+                    <!--  表格  -->
+                    <StackPanel Margin="0,10" VerticalAlignment="Top">
+                        <!--  表格-标题  -->
+                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
+                            <Border
+                                Width="60"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="序号" />
+                            </Border>
+                            <Border
+                                Width="100"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock FontWeight="Bold" Text="x轴" />
+                            </Border>
+                            <Border
+                                Width="100"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="通道" />
+                            </Border>
+                            <Border
+                                Width="120"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="坐标下限" />
+                            </Border>
+                            <Border
+                                Width="120"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="坐标上限" />
+                            </Border>
+                            <Border
+                                Width="100"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock FontWeight="Bold" Text="y轴" />
+                            </Border>
+                            <Border
+                                Width="100"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="通道" />
+                            </Border>
+                            <Border
+                                Width="120"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="坐标下限" />
+                            </Border>
+                            <Border
+                                Width="120"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="坐标上限" />
+                            </Border>
+                            <Border
+                                Width="100"
+                                Margin="-1,0,0,0"
+                                Padding="10"
+                                Background="#ddd"
+                                BorderBrush="#aaa"
+                                BorderThickness="1">
+                                <TextBlock Text="是否显示" />
+                            </Border>
+                        </StackPanel>
+                        <!--  表格-数据  -->
+                        <ScrollViewer
+                            Height="500"
+                            Style="{StaticResource ForScrollviewer}"
+                            VerticalScrollBarVisibility="Auto">
+                            <ItemsControl ItemsSource="{Binding CurveSettings}">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Margin="0,-1,0,0" Orientation="Horizontal">
+                                            <Border
+                                                Width="60"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  序号  -->
+                                                <TextBlock VerticalAlignment="Center" Text="{Binding Index}" />
+                                            </Border>
+                                            <Border
+                                                Width="100"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  轴1  -->
+                                                <TextBlock
+                                                    VerticalAlignment="Center"
+                                                    FontWeight="Bold"
+                                                    Text="{Binding Axis1Name}" />
+                                            </Border>
+                                            <Border
+                                                Width="100"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  通道1  -->
+                                                <TextBlock VerticalAlignment="Center" Text="{Binding Channel1Name}" />
+                                            </Border>
+                                            <Border
+                                                Width="120"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  坐标下限1  -->
+                                                <TextBox
+                                                    Height="32"
+                                                    Padding="5,7"
+                                                    materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                    materialDesign:TextFieldAssist.SuffixText="{Binding Unit1}"
+                                                    materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                    BorderBrush="#FFA5A5A5"
+                                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                    Text="{Binding Min1, UpdateSourceTrigger=PropertyChanged}" />
+                                            </Border>
+                                            <Border
+                                                Width="120"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  坐标上限1  -->
+                                                <TextBox
+                                                    Height="32"
+                                                    Padding="5,7"
+                                                    materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                    materialDesign:TextFieldAssist.SuffixText="{Binding Unit1}"
+                                                    materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                    BorderBrush="#FFA5A5A5"
+                                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                    Text="{Binding Max1, UpdateSourceTrigger=PropertyChanged}" />
+                                            </Border>
+                                            <Border
+                                                Width="100"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  轴2  -->
+                                                <TextBlock
+                                                    VerticalAlignment="Center"
+                                                    FontWeight="Bold"
+                                                    Text="{Binding Axis2Name}" />
+                                            </Border>
+                                            <Border
+                                                Width="100"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  通道2  -->
+                                                <TextBlock VerticalAlignment="Center" Text="{Binding Channel2Name}" />
+                                            </Border>
+                                            <Border
+                                                Width="120"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  坐标下限2  -->
+                                                <TextBox
+                                                    Height="32"
+                                                    Padding="5,7"
+                                                    materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                    materialDesign:TextFieldAssist.SuffixText="{Binding Unit2}"
+                                                    materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                    BorderBrush="#FFA5A5A5"
+                                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                    Text="{Binding Min2, UpdateSourceTrigger=PropertyChanged}" />
+                                            </Border>
+                                            <Border
+                                                Width="120"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <!--  坐标上限2  -->
+                                                <TextBox
+                                                    Height="32"
+                                                    Padding="5,7"
+                                                    materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                    materialDesign:TextFieldAssist.SuffixText="{Binding Unit2}"
+                                                    materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                    BorderBrush="#FFA5A5A5"
+                                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                    Text="{Binding Max2, UpdateSourceTrigger=PropertyChanged}" />
+                                            </Border>
+                                            <Border
+                                                Width="100"
+                                                Margin="-1,0,0,0"
+                                                Padding="10"
+                                                Background="#FFF"
+                                                BorderBrush="#aaa"
+                                                BorderThickness="1">
+                                                <i:Interaction.Triggers>
+                                                    <i:EventTrigger EventName="MouseLeftButtonDown">
+                                                        <i:InvokeCommandAction Command="{Binding DataContext.ChangeVisibleCommand, RelativeSource={RelativeSource AncestorType=ItemsControl, Mode=FindAncestor}}" CommandParameter="{Binding}" />
+                                                    </i:EventTrigger>
+                                                </i:Interaction.Triggers>
+                                                <!--  是否显示  -->
+                                                <ToggleButton
+                                                    HorizontalAlignment="Left"
+                                                    IsChecked="{Binding IsVisible}"
+                                                    IsHitTestVisible="False" />
+                                            </Border>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="图表布局">
+                    <DockPanel Margin="0,10">
+                        <!--  行数 + 列数  -->
+                        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
+                            <TextBlock VerticalAlignment="Center" Text="布局行数：" />
+                            <TextBox
+                                Width="150"
+                                Height="30"
+                                Padding="5,7"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="#FFF"
+                                BorderBrush="#FFA5A5A5"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Text="{Binding CurveLayoutSetting.Rows, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshLayoutCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                            <TextBlock
+                                Margin="10,0,0,0"
+                                VerticalAlignment="Center"
+                                Text="布局列数：" />
+                            <TextBox
+                                Width="150"
+                                Height="30"
+                                Padding="5,7"
+                                materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                Background="#FFF"
+                                BorderBrush="#FFA5A5A5"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Text="{Binding CurveLayoutSetting.Cols, UpdateSourceTrigger=PropertyChanged}">
+                                <i:Interaction.Triggers>
+                                    <i:EventTrigger EventName="TextChanged">
+                                        <i:InvokeCommandAction Command="{Binding RefreshLayoutCommand}" />
+                                    </i:EventTrigger>
+                                </i:Interaction.Triggers>
+                            </TextBox>
+                        </StackPanel>
+                        <!--  曲线布局设置项  -->
+                        <StackPanel Margin="0,10,0,0" DockPanel.Dock="Top">
+                            <!--  表格-标题  -->
+                            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
+                                <Border
+                                    Width="435"
+                                    Padding="10"
+                                    Background="#ddd"
+                                    BorderBrush="#aaa"
+                                    BorderThickness="1">
+                                    <TextBlock Text="曲线" />
+                                </Border>
+                                <Border
+                                    Width="150"
+                                    Margin="-1,0,0,0"
+                                    Padding="10"
+                                    Background="#ddd"
+                                    BorderBrush="#aaa"
+                                    BorderThickness="1">
+                                    <TextBlock Text="行" />
+                                </Border>
+                                <Border
+                                    Width="150"
+                                    Margin="-1,0,0,0"
+                                    Padding="10"
+                                    Background="#ddd"
+                                    BorderBrush="#aaa"
+                                    BorderThickness="1">
+                                    <TextBlock Text="跨行数" />
+                                </Border>
+                                <Border
+                                    Width="150"
+                                    Margin="-1,0,0,0"
+                                    Padding="10"
+                                    Background="#ddd"
+                                    BorderBrush="#aaa"
+                                    BorderThickness="1">
+                                    <TextBlock Text="列" />
+                                </Border>
+                                <Border
+                                    Width="150"
+                                    Margin="-1,0,0,0"
+                                    Padding="10"
+                                    Background="#ddd"
+                                    BorderBrush="#aaa"
+                                    BorderThickness="1">
+                                    <TextBlock Text="跨列数" />
+                                </Border>
+                            </StackPanel>
+                            <!--  表格-数据  -->
+                            <ScrollViewer
+                                Height="200"
+                                Style="{StaticResource ForScrollviewer}"
+                                VerticalScrollBarVisibility="Auto">
+                                <ItemsControl ItemsSource="{Binding CurveLayoutSetting.CurveLayoutSettingItems}">
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <StackPanel />
+                                        </ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Margin="0,-1,0,0" Orientation="Horizontal">
+                                                <Border
+                                                    Width="435"
+                                                    Padding="10"
+                                                    Background="#FFF"
+                                                    BorderBrush="#aaa"
+                                                    BorderThickness="1">
+                                                    <!--  曲线名称  -->
+                                                    <TextBlock
+                                                        VerticalAlignment="Center"
+                                                        FontWeight="Bold"
+                                                        Text="{Binding CurveName}" />
+                                                </Border>
+                                                <Border
+                                                    Width="150"
+                                                    Margin="-1,0,0,0"
+                                                    Padding="10"
+                                                    Background="#FFF"
+                                                    BorderBrush="#aaa"
+                                                    BorderThickness="1">
+                                                    <!--  行  -->
+                                                    <TextBox
+                                                        Height="30"
+                                                        Padding="5,7"
+                                                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                        BorderBrush="#FFA5A5A5"
+                                                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                        Text="{Binding Row, UpdateSourceTrigger=PropertyChanged}">
+                                                        <i:Interaction.Triggers>
+                                                            <i:EventTrigger EventName="TextChanged">
+                                                                <i:InvokeCommandAction Command="{Binding DataContext.RefreshLayoutCommand, RelativeSource={RelativeSource AncestorType=ItemsControl, Mode=FindAncestor}}" />
+                                                            </i:EventTrigger>
+                                                        </i:Interaction.Triggers>
+                                                    </TextBox>
+                                                </Border>
+                                                <Border
+                                                    Width="150"
+                                                    Margin="-1,0,0,0"
+                                                    Padding="10"
+                                                    Background="#FFF"
+                                                    BorderBrush="#aaa"
+                                                    BorderThickness="1">
+                                                    <!--  跨行数  -->
+                                                    <TextBox
+                                                        Height="30"
+                                                        Padding="5,7"
+                                                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                        BorderBrush="#FFA5A5A5"
+                                                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                        Text="{Binding RowSpan, UpdateSourceTrigger=PropertyChanged}">
+                                                        <i:Interaction.Triggers>
+                                                            <i:EventTrigger EventName="TextChanged">
+                                                                <i:InvokeCommandAction Command="{Binding DataContext.RefreshLayoutCommand, RelativeSource={RelativeSource AncestorType=ItemsControl, Mode=FindAncestor}}" />
+                                                            </i:EventTrigger>
+                                                        </i:Interaction.Triggers>
+                                                    </TextBox>
+                                                </Border>
+                                                <Border
+                                                    Width="150"
+                                                    Margin="-1,0,0,0"
+                                                    Padding="10"
+                                                    Background="#FFF"
+                                                    BorderBrush="#aaa"
+                                                    BorderThickness="1">
+                                                    <!--  列  -->
+                                                    <TextBox
+                                                        Height="30"
+                                                        Padding="5,7"
+                                                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                        BorderBrush="#FFA5A5A5"
+                                                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                        Text="{Binding Column, UpdateSourceTrigger=PropertyChanged}">
+                                                        <i:Interaction.Triggers>
+                                                            <i:EventTrigger EventName="TextChanged">
+                                                                <i:InvokeCommandAction Command="{Binding DataContext.RefreshLayoutCommand, RelativeSource={RelativeSource AncestorType=ItemsControl, Mode=FindAncestor}}" />
+                                                            </i:EventTrigger>
+                                                        </i:Interaction.Triggers>
+                                                    </TextBox>
+                                                </Border>
+                                                <Border
+                                                    Width="150"
+                                                    Margin="-1,0,0,0"
+                                                    Padding="10"
+                                                    Background="#FFF"
+                                                    BorderBrush="#aaa"
+                                                    BorderThickness="1">
+                                                    <!--  跨列数  -->
+                                                    <TextBox
+                                                        Height="30"
+                                                        Padding="5,7"
+                                                        materialDesign:TextFieldAssist.HasOutlinedTextField="True"
+                                                        materialDesign:TextFieldAssist.TextFieldCornerRadius="2"
+                                                        BorderBrush="#FFA5A5A5"
+                                                        Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                                        Text="{Binding ColumnSpan, UpdateSourceTrigger=PropertyChanged}">
+                                                        <i:Interaction.Triggers>
+                                                            <i:EventTrigger EventName="TextChanged">
+                                                                <i:InvokeCommandAction Command="{Binding DataContext.RefreshLayoutCommand, RelativeSource={RelativeSource AncestorType=ItemsControl, Mode=FindAncestor}}" />
+                                                            </i:EventTrigger>
+                                                        </i:Interaction.Triggers>
+                                                    </TextBox>
+                                                </Border>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </ScrollViewer>
+                        </StackPanel>
+                        <!--  实时布局预览  -->
+                        <Border
+                            Margin="0,10,0,0"
+                            Background="#FFF"
+                            CornerRadius="3">
+                            <Grid>
+                                <TextBlock
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    FontSize="23"
+                                    Foreground="#BBB"
+                                    IsHitTestVisible="False"
+                                    Text="实时布局预览" />
+                                <Grid x:Name="GridForPreview" />
+                            </Grid>
+                        </Border>
+                    </DockPanel>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </Grid>
+</Page>

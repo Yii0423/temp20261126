@@ -1,0 +1,1027 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>UTMTopCS</name>
+    </assembly>
+    <members>
+        <member name="F:UTMTopCS.Enum.URunType.Stop">
+            <summary>
+            停止
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunType.Steping">
+            <summary>
+            步骤中
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunType.OpenLooping">
+            <summary>
+            开环中
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunType.Undefined">
+            <summary>
+            未定义
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunStatus.Hold">
+            <summary>
+            保持
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunStatus.Advance">
+            <summary>
+            进程
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunStatus.Recoil">
+            <summary>
+            回程
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Enum.URunStatus.Undefined">
+            <summary>
+            未定义        /// </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.ControlCoreSetting">
+            <summary>
+            控制器核心配置
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlCoreSetting.AxisList">
+            <summary>
+            轴列表
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlCoreSetting.IOConfigList">
+            <summary>
+            开关配置
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.Axis">
+            <summary>
+            轴
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.Baud">
+            <summary>
+            波特率
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SendFreq">
+            <summary>
+            数据上送频率
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.Serial">
+            <summary>
+            设备编号
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.Mac">
+            <summary>
+            Mac地址
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmMax">
+            <summary>
+            最大开度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmA">
+            <summary>
+            A相初始开度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmB">
+            <summary>
+            B相初始开度					
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmUp">
+            <summary>
+            上升时间(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmDn">
+            <summary>
+            下降时间(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmBase">
+            <summary>
+            基础频率(Hz)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmFreq">
+            <summary>
+            颤振频率(Hz)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.PwmAmpl">
+            <summary>
+            颤振幅度(%)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlMax">
+            <summary>
+            最大控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlMaxCnt">
+            <summary>
+            最大控制量保护
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlOnceMax">
+            <summary>
+            单次最大控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlOnceMin">
+            <summary>
+            单次最小控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlOpen">
+            <summary>
+            初始控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlBack">
+            <summary>
+            回退控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlDir">
+            <summary>
+            运行方向
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlMiddle">
+            <summary>
+            中位控制量
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlUnloadDelay">
+            <summary>
+            卸载延时(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlUnloadDelay2">
+            <summary>
+            丝杆卸载延时(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlStopDelay">
+            <summary>
+            停止延时(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlBack2">
+            <summary>
+            伺服阀换向开度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlMiddle2">
+            <summary>
+            伺服阀中位开度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlLoPosi">
+            <summary>
+            位置限位下限
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.CtrlHiPosi">
+            <summary>
+            位置限位上限
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SpecKbQspd0">
+            <summary>
+            第0组手控盒快速速度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SpecKbSspd0">
+            <summary>
+            第0组手控盒慢速速度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SpecKbQspd1">
+            <summary>
+            第1组手控盒快速速度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SpecKbSspd1">
+            <summary>
+            第1组手控盒慢速速度
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Axis.SpecProtect">
+            <summary>
+            默认保护使能
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.Channel">
+            <summary>
+            通道
+            </summary>ss
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Channel.Name">
+            <summary>
+            通道名称
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.IOActionSwitchConfig.AxisId">
+            <summary>
+            轴Id
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.IOActionSwitchConfig.Bit">
+            <summary>
+            位
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.IOActionSwitchConfig.Status">
+            <summary>
+            开启:1/关闭:0
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.ControlNormalSetting">
+            <summary>
+            控制器一般配置
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlNormalSetting.SampleConfigList">
+            <summary>
+            采样数据配置
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.AxisNormalConfig.Name">
+            <summary>
+            设备名称
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.AxisNormalConfig.Ip">
+            <summary>
+            Ip地址
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Tag.Name">
+            <summary>
+            名称
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Tag.Symbol">
+            <summary>
+            符号
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Tag.Unit">
+            <summary>
+            单位
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Tag.Description">
+            <summary>
+            描述
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.ControlStep">
+            <summary>
+            控制步骤
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStep.ParentId">
+            <summary>
+            用于记录循环子对象的父Id
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStep.LoadLevel">
+            <summary>
+            是否同步
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.ChannelId">
+            <summary>
+            控制方式-通道Id-（通道跟随步骤、目标跟随步骤、周期加载步骤、速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.ClutchValue">
+            <summary>
+            离合参数值-（通道跟随步骤、目标跟随步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.ClutchType">
+            <summary>
+            离合类型-（通道跟随步骤、目标跟随步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Base">
+            <summary>
+            跟随基数-（通道跟随步骤、目标跟随步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Ratio">
+            <summary>
+            跟随比例-（通道跟随步骤、目标跟随步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.FollowChannelId">
+            <summary>
+            跟随的通道id-（通道跟随步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Zero">
+            <summary>
+            零点或速度均值-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.SmoothValue">
+            <summary>
+            频率和振幅过渡系数 0:不启用  1~255：过度系数值，由下位机自行解释-（周期加载步骤、速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Count">
+            <summary>
+            周期数-（周期加载步骤、循环步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Phase">
+            <summary>
+            相位角-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Frequency">
+            <summary>
+            频率-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Half">
+            <summary>
+            半波类型 0:不启用 1：启用半波  2：启用连续半波-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Duty">
+            <summary>
+            占空比-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Amplitude">
+            <summary>
+            振幅-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.Wave">
+            <summary>
+            控制波形-（周期加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.HoldTime">
+            <summary>
+            保持时间-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.HoldChannelId">
+            <summary>
+            保持通道ID-(速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.TargetValue">
+            <summary>
+            目标值-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.TargetProp">
+            <summary>
+            目标属性-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.TargetChannelId">
+            <summary>
+            目标通道-(速度加载步骤)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.LoadSpeed">
+            <summary>
+            控制速度-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.ControlStepDetail.LoadDir">
+            <summary>
+            控制方向 0：'O'，1：'P'，2：'N'-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.Sensor">
+            <summary>
+            传感器
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.Type">
+            <summary>
+            电器分类
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.Type1">
+            <summary>
+            物理分类
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.CtrlEntry">
+            <summary>
+            (正向)控制入口
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.CtrlEntry2">
+            <summary>
+            (负向)控制入口
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.PostFull">
+            <summary>
+            正向满量程
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.NegFull">
+            <summary>
+            反向满量程
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.HoldPrf">
+            <summary>
+            保持提前系数
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.HoldSpeed">
+            <summary>
+            保持速度系数
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.HoldBrake">
+            <summary>
+            保持制动系数
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.IdleThreshold">
+            <summary>
+            开环安全阈值
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.SpeedThreshold">
+            <summary>
+            加载过程过速阈值
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.UnloadDelayTime">
+            <summary>
+            卸载延时(s)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.UnloadDelayCode">
+            <summary>
+            卸载码
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.Modulus">
+            <summary>
+            默认刚度系数
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.ChannelMap">
+            <summary>
+            通道映射值
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.PIDList">
+            <summary>
+            PID集合（集合长度不能超过5）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.PositiveCaliTableList">
+            <summary>
+            正方向校准点集合（集合长度在  2~16）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.Sensor.OppositeCaliTableList">
+            <summary>
+            正方向校准点集合（集合长度在  2~16）
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.CaliTable">
+            <summary>
+            校准点
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.MachineType">
+            <summary>
+            机型
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.Config.MachineType.CalibrateEnum">
+            <summary>
+            校准枚举
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.Config.UValueObj">
+            <summary>
+            Sample对象值
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Model.Config.UValueObj.ChnlIndex2ValueDic">
+            <summary>
+            字典（通道索引-通道值对象）
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UAxis">
+            <summary>
+            轴对象
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.#ctor(System.Int64,System.String,System.String,System.Collections.Generic.List{UTMTopCS.Model.UChannel})">
+            <summary>
+            初始化
+            </summary>
+            <param name="connectStr">连接字符串</param>
+        </member>
+        <member name="P:UTMTopCS.Model.UAxis.HiPosi">
+            <summary>
+            限位上限
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UAxis.LoPosi">
+            <summary>
+            限位下限
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendParams">
+            <summary>
+            下发运行参数到轴中
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.Connect(System.Boolean)">
+            <summary>
+            连接（默认使用配置好的参数连接）        
+            </summary>
+            <param name="isWriteParams">连接成功后是否将配置参数写入参数到轴</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.Connect(System.String,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            连接
+            </summary>
+            <param name="ip">ip地址</param>
+            <param name="hostPort">主机端口号</param>
+            <param name="devicePort">设备端口号</param>
+            <param name="isWriteParams">连接成功后是否将配置参数写入参数到轴</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.DisConnect">
+            <summary>
+            断开连接
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.GetError">
+            <summary>
+            获取报警代码
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.ClearError">
+            <summary>
+            清除报警
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetSwitch(System.UInt16,System.UInt16,System.UInt16)">
+            <summary>
+            设置开关量
+            </summary>
+            <param name="wClear"></param>
+            <param name="wSet"></param>
+            <param name="wNot"></param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetPidCorr(System.Single)">
+            <summary>
+            设置pid系数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.PrivateAccess">
+            <summary>
+            进入/退出某种特权访问状态（张建已封装，不需要写）
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.ReadParams">
+            <summary>
+            读取参数(暂时读取所有参数-可能会读不出来)
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.WriteParams">
+            <summary>
+            写入参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.ReadPrivateParams">
+            <summary>
+            读取特权参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.WritePrivateParams(Singo.ATLP.UTMTop.UTMPrivates)">
+            <summary>
+            写入特权参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.ReadPcParams(System.Int32,System.Int32)">
+            <summary>
+            读取PC管理区域参数
+            </summary>
+            <param name="addr">起始地址</param>
+            <param name="len">长度</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.WritePcParams(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+            写入PC管理区域参数
+            </summary>
+            <param name="prm">内容</param>
+            <param name="addr">起始地址</param>
+            <param name="len">长度</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.BackupParams">
+            <summary>
+            备份参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.RestoreParams">
+            <summary>
+            还原参数(没啥用，暂时不加)
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.Protect(System.UInt16,System.UInt16,System.UInt16)">
+            <summary>
+            设备保护使能
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.OpenReset">
+            <summary>
+            控制量复位
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendOpen(System.Int32)">
+            <summary>
+            开环控制
+            </summary>
+            <param name="open"></param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendOpenEx(System.Int32,System.Int32)">
+            <summary>
+            开环控制
+            </summary>
+            <param name="open">控制量</param>
+            <param name="execType">执行方式----0：定位开环  1：开环正向   2：开环负向   3：带反馈的定位开环</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.ForwardDir(System.Byte)">
+            <summary>
+            进程运行方向与运行方向有关
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetDest(Singo.ATLP.UTMTop.UTMSetDest)">
+            <summary>
+            更新目标值
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetDest(Singo.ATLP.UTMTop.UTMSetDest[])">
+            <summary>
+            更新目标值
+            </summary>
+            <param name="dests"></param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetComposite">
+            <summary>
+            设置复合命令(暂时不用)
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SyncSignal">
+            <summary>
+            同步时钟信号(暂时不做)
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendStep(UTMTopCS.Model.UStep)">
+            <summary>
+            发送步骤
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.Start">
+            <summary>
+            开始运行（步骤流程）
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.Stop">
+            <summary>
+            停止运行(步骤流程)
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.JumpStep(System.Int32,System.Boolean)">
+            <summary>
+            跳转步骤
+            </summary>
+            <param name="stepIndex">步骤索引</param>
+            <param name="wait">true：等待跳转  false：立即跳转</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendStart">
+            <summary>
+            开始发送实时数据 （注：当下位机是老版本时，配置的SampleConfigList无效）
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendStop">
+            <summary>
+            停止发送实时数据
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetSendFreq(System.UInt16,System.UInt16)">
+            <summary>
+            设置采样上送频率(XMC动态控制器)，静态和动态的采样频率可以设置不同的频率
+            </summary>
+            <param name="freqStatic">静态采样频率</param>
+            <param name="freqDynamic">动态采样频率</param>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetTare(System.Byte)">
+            <summary>
+            设置零点
+            </summary>
+            <param name="chnl">通道索引</param>
+            <returns>通道当前的绝对码</returns>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetTare(System.Byte,System.Int32)">
+            <summary>
+            设置零点
+            <paramref name="chnl">通道索引</paramref>
+            <paramref name="tareCode">绝对码</paramref>
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SendValue(System.Byte,System.Single)">
+            <summary>
+            设置当前示值
+            </summary>
+            <param name="chnl">通道索引</param>
+            <param name="value">值</param>
+            <returns>零点码</returns>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SyncClock">
+            <summary>
+            同步时钟
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.GetDuration">
+            <summary>
+            获得时长同步结果
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.SetDuration">
+            <summary>
+            设置（修正）时长
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UAxis.GetClock">
+            <summary>
+            获得时钟信息
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UStepManager">
+            <summary>
+            步骤管理
+            </summary>
+        </member>
+        <member name="F:UTMTopCS.Model.UStepManager.stepList">
+            <summary>
+            现有步骤列表
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UStepManager.SendFormula(UTMTopCS.Model.Config.Formula)">
+            <summary>
+            传递配方对象
+            </summary>
+            <param name="formula"></param>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="T:UTMTopCS.Model.UStepChlGear">
+            <summary>
+            通道跟随步骤
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.ClutchValue">
+            <summary>
+            离合参数值
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.ClutchType">
+            <summary>
+            离合类型
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.Base">
+            <summary>
+            跟随基数 跟随变化的基数，跟随值 = 目标通道值 * Ratio + Base
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.Ratio">
+            <summary>
+              跟随比例 跟随变化的比例，跟随值 = 目标通道值 * Ratio + Base
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.Channel">
+            <summary>
+            跟随的通道
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.Axis">
+            <summary>
+            跟随的轴
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepChlGear.LoadType">
+            <summary>
+            控制方式(以哪一路通道进行加载)
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UStepDstGear">
+            <summary>
+            目标跟随步骤
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UStepPeriod">
+            <summary>
+            周期加载步骤
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UStepSpeed">
+            <summary>
+            直线加载步骤
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.SmoothValue">
+            <summary>
+            频率和振幅过渡系数 0:不启用  1~255：过度系数值，由下位机自行解释-（周期加载步骤、速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.HoldTime">
+            <summary>
+            保持时间-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.HoldType">
+            <summary>
+            保持通道ID-(速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.TargetValue">
+            <summary>
+            目标值-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.TargetProp">
+            <summary>
+            目标属性-（速度加载步骤）  目标属性 'A':绝对目标 'R':相对目标
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.TargetType">
+            <summary>
+            目标通道-(速度加载步骤)
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.LoadSpeed">
+            <summary>
+            控制速度-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStepSpeed.LoadDir">
+            <summary>
+            控制方向 0：'O'，1：'P'，2：'N'-（速度加载步骤）
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UStep.UInt32Dic">
+            <summary>
+            对应UTMStep AsUint32类，key代表索引，value代表值
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UChannel">
+            <summary>
+            通道对象
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UChannel.Value">
+            <summary>
+            通道绑定的传感器值
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UChannel.AxisId">
+            <summary>
+            关联的轴对象
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UController.InitConfig">
+            <summary>
+            读取设备配置文件，初始化轴、通道、i/o、传感器对象,并将参数写入到轴中
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UController.SetName(System.String)">
+            <summary>
+            设置设备名称
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UController.Connect">
+            <summary>
+            连接全部轴
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UController.Disconnect">
+            <summary>
+            断开全部轴的连接
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UController.FirmwareUpgrade">
+            <summary>
+            固件升级
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UException">
+            <summary>
+            UTMTopCs异常类
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.UIO">
+            <summary>
+            I/O口
+            </summary>
+        </member>
+        <member name="P:UTMTopCS.Model.UIO.SwitchList">
+            <summary>
+            I/O口绑定的开关地址
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.UIO.SendAction(System.String,System.Boolean)">
+            <summary>
+            发送动作命令
+            <paramref name="name">动作名称</paramref>
+            <paramref name="isReverse">是否取反</paramref>
+            </summary>
+        </member>
+        <member name="T:UTMTopCS.Model.USensor">
+            <summary>
+            传感器对象
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.USensor.SelectDir(System.Int32,System.Boolean)">
+            <summary>
+            选择标定表
+            </summary>
+            <param name="isPositive">方向----true：使用正向标定表  false：使用反向标定表</param>
+        </member>
+        <member name="M:UTMTopCS.Model.USensor.WritePidParams(System.Int32)">
+            <summary>
+            写入Pid参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.USensor.WriteOtherParams(System.Int32)">
+            <summary>
+            写入杂项参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.Model.USensor.GetValueByCode(System.Double)">
+            <summary>
+            通过码获取值（根据标定表）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UTMTopCS.Model.USensor.GetCodeByValue(System.Double)">
+            <summary>
+            根据值获取码
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="T:UTMTopCS.UTMTopConfig">
+            <summary>
+            设备配置相关
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.UTMTopConfig.GetControlCoreInfo(System.String)">
+            <summary>
+            获取核心参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.UTMTopConfig.SetControlCoreInfo(UTMTopCS.Model.Config.ControlCoreSetting)">
+            <summary>
+            保存核心参数
+            </summary>
+            <param name="controlDetail"></param>
+        </member>
+        <member name="M:UTMTopCS.UTMTopConfig.GetControlNormalInfo(System.String)">
+            <summary>
+            获取普通参数
+            </summary>
+        </member>
+        <member name="M:UTMTopCS.UTMTopConfig.SetControlNormalInfo(UTMTopCS.Model.Config.ControlNormalSetting)">
+            <summary>
+            保存普通参数
+            </summary>
+            <param name="controlDetail"></param>
+        </member>
+    </members>
+</doc>

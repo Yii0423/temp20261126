@@ -1,0 +1,488 @@
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.Exception 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleLoadException 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleLoadExceptionHandlerException 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleUninitializer 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.OpenMPWithMultipleAppdomainsException 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned char> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<short> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned short> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<int> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned int> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<float> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<double> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValueString<System::String ^> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC_DEVICE 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC_PWM 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC_CTRL 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC_SPEC 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC_INSIDE 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMC 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMS_MISC 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMS_PID 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMS_CALI 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMPRMS 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMCommands 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSample 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleCustomFieldTag 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSamples 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleCtrlStatus 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleSwitch 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleRSwitchIn 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleRSwitchOut 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleRWSwitch 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleHead 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleC 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<int,20> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<int,44> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<float,68> 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleEx 生成存根: 类型没有对程序集可见的构造函数。构造函数本身或参数可能不可见。。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x065a67cc.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x0f3b9646.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x56769799.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x596c756f.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x6660c9b1.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x88c8ed9d.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x8b5a8b92.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x91c65320.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x9c83a709.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xdf32f105.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xeb4f7d22.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xf6de8c01.CppInlineNamespaceAttribute 生成存根: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _Cvtvec 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _iobuf 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __crt_locale_pointers 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __crt_locale_data_public 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _GUID 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _TP_CALLBACK_ENVIRON_V3 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _DEVICE_MANAGE_DATA_SET_ATTRIBUTES 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _DEVICE_DATA_SET_RANGE 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _DEVICE_DSM_DEFINITION 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 type_info 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _Ctypevec 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 lconv 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _Collvec 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _Mbstatet 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tm 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _s__RTTIClassHierarchyDescriptor 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _s__RTTICompleteObjectLocator 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _s__RTTIBaseClassDescriptor 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_27 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_29 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _s__CatchableType 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagMSG 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 HWND__ 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_24 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_20 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _ldiv_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _stat64i32 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_12 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_16 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _s__ThrowInfo 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_20 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_24 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_22 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_76 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_8 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 HINSTANCE__ 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_25 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_23 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_33 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__CatchableTypeArray$_extraBytes_12 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _DEVICE_MANAGE_DATA_SET_ATTRIBUTES_OUTPUT 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __std_type_info_data 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __type_info_node 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagVARIANT 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_34 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_21 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_26 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_36 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagRECT 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__CatchableTypeArray$_extraBytes_8 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__RTTIBaseClassArray$_extraBytes_4 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _SECURITY_ATTRIBUTES 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagPROPVARIANT 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_35 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_19 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__CatchableTypeArray$_extraBytes_16 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_28 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 timespec 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 HDC__ 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagTEXTMETRICW 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __std_exception_data 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_79 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _lldiv_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_s__CatchableTypeArray$_extraBytes_20 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _CUSTOM_SYSTEM_EVENT_TRIGGER_CONFIG 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _timespec64 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_30 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 stat 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_31 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 gcroot<Singo::ATLP::UTMTop::UTMCtrlloop ^> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_42 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 $_TypeDescriptor$_extraBytes_37 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 gcroot<Singo::ATLP::UTMTop::UTMTop ^> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __m128 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __m64 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _EXCEPTION_POINTERS 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _EVENT_DESCRIPTOR 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 tagTEXTMETRICA 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __crt_fast_encoded_nullptr_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 _EVENT_DATA_DESCRIPTOR 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 EHExceptionRecord 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 IUnknown 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 gcroot<System::String ^> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 __s_GUID 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ICLRRuntimeHost 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ICorRuntimeHost 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BC@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0O@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0P@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BF@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY06$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY08$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY07$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BA@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BG@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BL@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BH@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BM@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BI@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BN@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY02$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY02$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY00$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY07$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY08$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY06$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0L@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0N@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0FG@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0IH@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY05$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY04$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0FG@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0IH@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0L@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY04$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0N@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0HJ@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY00$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0M@_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0M@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BF@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BF@_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0M@$$CBD 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0M@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0P@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BL@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BN@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0P@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BA@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0L@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY06Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY08Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY05Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BL@_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0CA@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0N@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY02Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01U?$atomic@I@std@@ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY08PB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0DBI@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0M@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BN@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BN@_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0P@_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY05D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY03Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0P@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0CI@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0EA@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY04D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY03E 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY04_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY04Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY07D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY155$$CBW4memory_order@std@@ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BL@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY05M 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY05H 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BF@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BG@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BD@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BC@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BE@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0O@Q6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0BA@D 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY01UXUTMTopCallBack@UTM@ATLP@Singo@@ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0O@$$CB_W 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0A@P6AHXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY00Q6MPBXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CppImplementationDetails>.$ArrayType$$$BY0A@P6AXXZ 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.Exception 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleLoadException 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleLoadExceptionHandlerException 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ModuleUninitializer 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.OpenMPWithMultipleAppdomainsException 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.DefaultDomain 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.LanguageSupport 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.AtExitLock 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 <CrtImplementationDetails>.ThisModule 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x065a67cc.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x0f3b9646.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x56769799.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x596c756f.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x6660c9b1.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x88c8ed9d.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x8b5a8b92.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x91c65320.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0x9c83a709.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0xdf32f105.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0xeb4f7d22.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 ?A0xf6de8c01.__clr_placement_new_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XStepV 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XUTMTop 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XSampleEx 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XSampleHead 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XCtrlStatus 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XRWSwitch 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XDeviceDetail 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.CryptInfo 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.SensorValid 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XSetDest 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XRSwitchIn 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XRSwitchOut 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XCloseLoopEvent 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XDeviceVersion 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.XUTMTopCallBack 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTM.PRMC_DEVICE 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<float> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValue<double> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMValueString<System::String ^> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleCustomFieldTag 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<int,20> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<int,44> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMSampleChnlValue<float,68> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMCloseLoopEvent 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMTopCallBack 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 Singo.ATLP.UTMTop.UTMTopDLL 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.error_code 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string<char,std::char_traits<char>,std::allocator<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Zero_then_variadic_args_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ostreambuf_iterator<wchar_t,std::char_traits<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.istreambuf_iterator<wchar_t,std::char_traits<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ostreambuf_iterator<char,std::char_traits<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.istreambuf_iterator<char,std::char_traits<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._One_then_variadic_args_t 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_const_iterator<std::_String_val<std::_Simple_types<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_const_iterator<std::_String_val<std::_Simple_types<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<bool> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<signed char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<unsigned char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<char16_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<char32_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<long> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<__int64> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<unsigned short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<unsigned long> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<unsigned __int64> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<float> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<double> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numeric_limits<long double> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.exception 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_exception 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_alloc 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_array_new_length 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.exception_ptr 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.nested_exception 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocate_traits 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Container_base0 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Fake_allocator 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Iterator_base0 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Iterator_base12 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Container_base12 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Fake_proxy_ptr_impl 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.tuple<> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.logic_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.domain_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.invalid_argument 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.length_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.out_of_range 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.runtime_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.overflow_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.underflow_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.range_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.atomic_flag 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.error_category 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.error_condition 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._System_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.system_error 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._System_error_message 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Generic_error_category 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Iostream_error_category2 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._System_error_category 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_cast 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_typeid 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.__non_rtti_object 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.bad_weak_ptr 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Ref_count_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Facet_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Timevec 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Locinfo 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.locale 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt<char16_t,char,_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt<char32_t,char,_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt<wchar_t,char,_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt<unsigned short,char,_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ctype_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ctype<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ctype<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ctype<unsigned short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.ios_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.messages_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.money_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.time_base 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.vector<Singo::ATLP::UTM::XSetDest,std::allocator<Singo::ATLP::UTM::XSetDest> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.collate<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.collate<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.time_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.time_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.time_put<char,std::ostreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.time_get<char,std::istreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.money_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.moneypunct<wchar_t,0> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.moneypunct<wchar_t,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Mpunct<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.money_put<char,std::ostreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.money_get<char,std::istreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.moneypunct<char,0> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.moneypunct<char,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Mpunct<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.num_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.num_get<wchar_t,std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numpunct<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.num_put<char,std::ostreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.num_get<char,std::istreambuf_iterator<char,std::char_traits<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.numpunct<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.messages<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.messages<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_streambuf<wchar_t,std::char_traits<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_streambuf<char,std::char_traits<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.codecvt<char,char,_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Yarn<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Yarn<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Conditionally_enabled_hash<int,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.atomic<long> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Atomic_storage<long,4> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string<char32_t,std::char_traits<char32_t>,std::allocator<char32_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string<char16_t,std::char_traits<char16_t>,std::allocator<char16_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string_view<char32_t,std::char_traits<char32_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string_view<char16_t,std::char_traits<char16_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string_view<wchar_t,std::char_traits<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.basic_string_view<char,std::char_traits<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<char32_t>,std::_String_val<std::_Simple_types<char32_t> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<char16_t>,std::_String_val<std::_Simple_types<char16_t> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<wchar_t>,std::_String_val<std::_Simple_types<wchar_t> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<char>,std::_String_val<std::_Simple_types<char> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_val<std::_Simple_types<char32_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_val<std::_Simple_types<char16_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_val<std::_Simple_types<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_val<std::_Simple_types<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.fpos<_Mbstatet> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<char> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Narrow_char_traits<char,int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Char_traits<char,int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._WChar_traits<wchar_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Char_traits<wchar_t,unsigned short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_iterator<std::_String_val<std::_Simple_types<char> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._String_iterator<std::_String_val<std::_Simple_types<wchar_t> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<Singo::ATLP::UTM::XSetDest> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<char32_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<char16_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Char_traits<char32_t,unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._WChar_traits<char16_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<Singo::ATLP::UTM::XSetDest>,std::_Vector_val<std::_Simple_types<Singo::ATLP::UTM::XSetDest> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Atomic_padded<long> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.unique_ptr<std::_Facet_base,std::default_delete<std::_Facet_base> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Atomic_storage<unsigned int,4> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Vector_val<std::_Simple_types<Singo::ATLP::UTM::XSetDest> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Char_traits<char16_t,unsigned short> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::default_delete<std::_Facet_base>,std::_Facet_base *,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.default_delete<std::_Facet_base> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<char32_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<char16_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Tidy_guard<std::numpunct<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Tidy_guard<std::numpunct<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Tidy_guard<std::_Mpunct<char> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Tidy_guard<std::_Mpunct<wchar_t> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Atomic_padded<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<Singo::ATLP::UTM::XSetDest> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Uninitialized_backout_al<std::allocator<Singo::ATLP::UTM::XSetDest> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Lockit 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<std::error_condition> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Container_proxy 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<std::error_code> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.atomic<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Shared_ptr_spin_lock 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Leave_proxy_unbound 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<float> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<long double> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.once_flag 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Basic_container_proxy_ptr12 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Distance_unknown 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Unused_parameter 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<double> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.hash<std::nullptr_t> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.less<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned int> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Vector_const_iterator<std::_Vector_val<std::_Simple_types<unsigned int> > > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.vector<unsigned int,std::allocator<unsigned int> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.allocator<unsigned int> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Compressed_pair<std::allocator<unsigned int>,std::_Vector_val<std::_Simple_types<unsigned int> >,1> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Vector_val<std::_Simple_types<unsigned int> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Default_allocator_traits<std::allocator<unsigned int> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.pair<unsigned int *,unsigned int *> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std._Uninitialized_backout_al<std::allocator<unsigned int> > 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$$FQAEAAV12@ID@Z.__l2.<lambda_b520e6e7dd2c85f4b83ca9ec1210796f> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$$FQAEAAV12@QBDI@Z.__l2.<lambda_4c04651f1675f62dd3603168f157397a> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?append@?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@$$FQAEAAV12@I_W@Z.__l2.<lambda_dd3ebc2beb833959bdddd48fc577e8ed> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?append@?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@$$FQAEAAV12@QB_WI@Z.__l2.<lambda_81024737dbc355ceadab6de384f2d3f0> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?insert@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$$FQAEAAV12@IID@Z.__l2.<lambda_6f15b3f3d520a31cb8e9581fa19a29aa> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?insert@?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@$$FQAEAAV12@II_W@Z.__l2.<lambda_33207f5e511f75d4236841966d7be680> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?push_back@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$$FQAEXD@Z.__l2.<lambda_6f04b3841c6ace20ee4fd1b3dbc592d0> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.?push_back@?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@$$FQAEX_W@Z.__l2.<lambda_000a440560208bdbd8b15cb5b1a8b6b3> 生成填充码: 类型签名包含不可从 C# 中调用的标识符。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 std.pmr.memory_resource 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x065a67cc.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x0f3b9646.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x56769799.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x596c756f.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x6660c9b1.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x88c8ed9d.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x8b5a8b92.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x91c65320.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0x9c83a709.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xdf32f105.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xeb4f7d22.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 无法为 vc.cppcli.attributes.?A0xf6de8c01.CppInlineNamespaceAttribute 生成填充码: 类型对 exported or assembly(UTMTopM.1.0.9083.26810.Fakes) 不可见。
+E:\xingao_repository\UTMTopM\source\UTMTopM\Fakes\UTMTopM.fakes : warning : 编译失败，将在不使用代码协定的情况下重试
